@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-29T10:30:24.424878+00:00",
+  "checkedAt": "2026-11-29T19:19:37.367131+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-11-29T10:30:24.424889+00:00",
+      "checkedAt": "2026-11-29T19:19:37.367143+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-11-29T10:30:25.601158+00:00",
+      "checkedAt": "2026-11-29T19:19:38.646286+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-11-29T10:30:26.790918+00:00",
+      "checkedAt": "2026-11-29T19:19:39.947179+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-11-29T10:30:31.798132+00:00",
+      "checkedAt": "2026-11-29T19:19:45.049993+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-11-29T10:30:35.081572+00:00",
+      "checkedAt": "2026-11-29T19:19:48.357934+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-11-29T10:30:35.169033+00:00",
+      "checkedAt": "2026-11-29T19:19:48.509342+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-11-29T10:30:35.216727+00:00",
+      "checkedAt": "2026-11-29T19:19:48.615580+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -146,17 +146,17 @@
     },
     {
       "topic": "games",
-      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 23:00:15 GMT",
-      "source": "How-To Geek"
-    },
-    {
-      "topic": "games",
-      "title": "Here are retro gaming goodies you can buy on Cyber Monday - PC Gamer",
+      "title": "I'm a nostalgic millennial, so I rounded up some retro gaming gear you can buy this Cyber Monday - PC Gamer",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejhybzNCMzg5MVc1ZzFuV1BLYjRyVGoxVUgxUWJwZzQxa3I3ZlZsTzJRME5NbmdLS3BsMnoyNExTeS1ad1M1VEU2TzdzYWkzVmpHVzJQZmxVSXhBVDVOTGdKSGd6SGU1QmxsT0w2QXRwRm5xOTN5RVA0X3dFY0lJbm9rRERyUkdqY00tNkxXa2U3dEFVS3k2V0RsMHp2SUtOclV3cmhQZ184MXhic0F6MDh3SURTYWR0SG9MTWdMejdBaUpTTmpr?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 16:15:41 GMT",
       "source": "PC Gamer"
+    },
+    {
+      "topic": "games",
+      "title": "My old Android phone now runs my whole retro gaming library on the TV, and it works great with a controller - XDA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUhJVUJuTEk1T3lkWWppdDdsVzVXblFIbGlaUmh4MnNwbE0yU0VDM0poWkZaUk9Ec3Z5TENMM3RnTDFtLXNKQ2ZhaFc2TktMNm92SFpOTUZKX3FWTUw3LWszbzA4WENJYm5ISGVUQjZtbG1saGpBcmtyaG9UUEZwUktzY0RmdFBGYmJFdHB1aUdMei1UaGVRTzhuWWRST0s2dXdjSXRHbWxmLTA?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 14:00:22 GMT",
+      "source": "XDA"
     },
     {
       "topic": "agriculture",
@@ -167,10 +167,10 @@
     },
     {
       "topic": "agriculture",
-      "title": "Japan looks to Bangladesh, Nepal for farmhands as Vietnamese recruiters struggle to fill jobs - VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQclZ6aV9nUWM5bXkwY19VOGpQU1R5WExBakNhY285MFBIX0ZuaXJwV2hZa1BMLVN6aTM3cGt1ZWl5dnZWdzBPUHlFQkI5UE9GWkJFcFYyVTktMDFpRkJJWl8xOEZoQmpjV2pDSzhQdllNLUNsT1pmYUphNVVxYlNyRlJ0RWVoSkdkUFQxUnJiZkN0NjN5N3h4UTdRbEp1bVppQmQ5MTRzN3R3RUxzT2RaYVV6UGtMdUx6NThYZFZUelZ6T0VjUXk2bk96VkFjTzRUYUNpSDRn?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 08:28:21 GMT",
-      "source": "VnExpress International"
+      "title": "Dr. Zubaida Urges Engaging the New Generation in Agriculture - https://businessinbangladesh.com.bd/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUM3Z0l5VFFsenhIQ0JKTXRGd1MyUmFNRFd5WW01eTVSYVp6bW90bjNJbm8yT2YzSlJ3SmNIQld4c25GY0pYTW0yTmZIdEZZMnNQNmhtbENYSGlGc1ZyVnpYUVF1NTBnVDVCbW03RlA5U0lZTU9DZndGRTFTM2dmYUtXNmNKNW5VYVhxcFRPQUZ2SUVKdUhYVXFxU3k?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 04:48:09 GMT",
+      "source": "https://businessinbangladesh.com.bd/"
     },
     {
       "topic": "agriculture",
@@ -181,38 +181,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Dr. Zubaida Urges Engaging the New Generation in Agriculture - https://businessinbangladesh.com.bd/",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUM3Z0l5VFFsenhIQ0JKTXRGd1MyUmFNRFd5WW01eTVSYVp6bW90bjNJbm8yT2YzSlJ3SmNIQld4c25GY0pYTW0yTmZIdEZZMnNQNmhtbENYSGlGc1ZyVnpYUVF1NTBnVDVCbW03RlA5U0lZTU9DZndGRTFTM2dmYUtXNmNKNW5VYVhxcFRPQUZ2SUVKdUhYVXFxU3k?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 04:48:09 GMT",
-      "source": "https://businessinbangladesh.com.bd/"
+      "title": "Bangladesh achieved remarkable success in agriculture: President - Daily Bonik Barta",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OGtLN1VsYTZSdW1jX05yZzNyT1ZsR1Y1Z1hYbFU4SmZpdWlxUklSUy1kMzM2NTNqbHh5OXFRczhlem02WUpZTXFISmpONTdmNkhuLXN2bHBXb3h0YjZTekJUUQ?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Daily Bonik Barta"
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh achieved remarkable success in agriculture: President - Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVmJxMm9CMkdRa1QwckxWTW95eUc2dFVVaHd4UXFHNDhDamF0X3FneV9pS3FUZW96WmdyX3h2cmY3ODZrLXprZFFHd05ZV2p4RzM0?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "title": "Rangpur farmers to produce 22.74-lakh tonnes of potatoes - Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04aDlha1JlRUZDR0NuYkM2bjVHTGlMTUJDN2VwYno0UW9hSnRMNWxKeTdmNmJHMXRTQ2dNNVZKY2pFMUZYcDJkZVBFNkxmeWpFVEwxSlRyZEU0MVU?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-11-29T10:30:35.286620+00:00",
+      "checkedAt": "2026-11-29T19:19:48.711247+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-11-29T10:30:35.781433+00:00",
+      "checkedAt": "2026-11-29T19:19:49.168486+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-11-29T10:30:36.133960+00:00",
+      "checkedAt": "2026-11-29T19:19:49.545975+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-11-29T10:30:36.525986+00:00",
+      "checkedAt": "2026-11-29T19:19:49.953770+00:00",
       "status": "ok"
     }
   ]
