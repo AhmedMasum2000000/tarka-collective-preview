@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T20:58:06.902406+00:00",
+  "checkedAt": "2026-11-29T02:09:47.283151+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-11-28T20:58:06.902419+00:00",
+      "checkedAt": "2026-11-29T02:09:47.283169+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-11-28T20:58:08.159598+00:00",
+      "checkedAt": "2026-11-29T02:09:48.521476+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-11-28T20:58:09.450706+00:00",
+      "checkedAt": "2026-11-29T02:09:49.759665+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-11-28T20:58:12.930638+00:00",
+      "checkedAt": "2026-11-29T02:09:52.227005+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-11-28T20:58:16.228778+00:00",
+      "checkedAt": "2026-11-29T02:09:55.610192+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-11-28T20:58:16.354558+00:00",
+      "checkedAt": "2026-11-29T02:09:55.776263+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-11-28T20:58:16.461056+00:00",
+      "checkedAt": "2026-11-29T02:09:56.072782+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -90,17 +90,17 @@
   "headlines": [
     {
       "topic": "clothing",
-      "title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 12:16:00 GMT",
-      "source": "Reuters"
-    },
-    {
-      "topic": "clothing",
       "title": "Bangladesh Agrees to Raise Minimum Wage for Garment Workers After Protests - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUhDS1A5OU9GR3dIRU5HRmJwUlNwZGZsVGg3WjNIcW5Ob3JKWl9acHQ2b0wtQWt0c24zd2lVclRzUDdxT1hGVEM1ck96cmxVb2FxVk8yOFhCUFlZMGdrNzBFVnNKTEdlWWw0RE5rTXdkMHNSYUVCbUF4S1gxYk9VNVhLN01pV2Rubm4zUEN2YVFJTDRj?oc=5",
       "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
       "source": "The New York Times"
+    },
+    {
+      "topic": "clothing",
+      "title": "Wage unrest tests Bangladesh garment industry's low-cost edge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR05KRGFYbENvaWx0SmpFTC1HdF9TVHFJa015S2gxYVZ5ZUc0eXQ3X1BoZkN2OFdseDdSMGpNa1MtZnpRY2FoUjlOUzBwR1hOY1p3cTZ2V0lRN09zbFl0NXNqX3BXenYtTFhLZDhHOHg4U3RRdDkxaVpGWWNheWVwaWdZcFBsNENiX0ZDQ0g3cGdlRlloZW5fTTNYZG44LUZDLVFsTGxNNWQtOTFSMThLbDJZai0zS29kQmRXUlpn?oc=5",
+      "publishedAt": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
     },
     {
       "topic": "clothing",
@@ -181,38 +181,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh needs a new generation of tech-savvy farmers - The Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGRJOUtaMGVIc0xVZThvYXpzemRwb05jb2xQc3FyVHdtYXpFTkxpaEF2My0tUG5OeF9ybjFyVDNDSzF0Zk5iaWdoWW1oODgtWWx5REhLcVM0RklyLWFILVJiemJIV0tfN29YcHFjR2dVTVFjWE9TVE9kdUh2MWdrUll3NHZxTW5mMTNuMkl1UnYxYmxkYVVEM3p5N1ZPZG5DekZKVWkxMTNHQQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "The Daily Star"
-    },
-    {
-      "topic": "agriculture",
       "title": "Dr. Zubaida Urges Engaging the New Generation in Agriculture - https://businessinbangladesh.com.bd/",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUM3Z0l5VFFsenhIQ0JKTXRGd1MyUmFNRFd5WW01eTVSYVp6bW90bjNJbm8yT2YzSlJ3SmNIQld4c25GY0pYTW0yTmZIdEZZMnNQNmhtbENYSGlGc1ZyVnpYUVF1NTBnVDVCbW03RlA5U0lZTU9DZndGRTFTM2dmYUtXNmNKNW5VYVhxcFRPQUZ2SUVKdUhYVXFxU3k?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 04:48:09 GMT",
       "source": "https://businessinbangladesh.com.bd/"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Government plans Tk14,000 crore agriculture transformation project - Dhaka Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXk2c2prYVVONGVzcndZdmxhM0p3Zi1yOVhvWTExZ1JhYlVkVUNTWGlEZGRYNzBCVWF4Y3JRck9iYzZSZ3E0eDBDQVNkT2Q5YzhrcDVOVGxUZzZ1S2lOSTllMUhYUjZYNlBPWlM2V3habU9YWi1KblRieUFsaW1rSzNVSDZLTVBQTklVa19GNTZycVpjYWR1bzVKY1RXN1QtclpaU29nbDV3UdIBqgFBVV95cUxQaXk2c2prYVVONGVzcndZdmxhM0p3Zi1yOVhvWTExZ1JhYlVkVUNTWGlEZGRYNzBCVWF4Y3JRck9iYzZSZ3E0eDBDQVNkT2Q5YzhrcDVOVGxUZzZ1S2lOSTllMUhYUjZYNlBPWlM2V3habU9YWi1KblRieUFsaW1rSzNVSDZLTVBQTklVa19GNTZycVpjYWR1bzVKY1RXN1QtclpaU29nbDV3UQ?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 11:54:39 GMT",
+      "source": "Dhaka Tribune"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-11-28T20:58:16.628238+00:00",
+      "checkedAt": "2026-11-29T02:09:56.205462+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-11-28T20:58:17.288359+00:00",
+      "checkedAt": "2026-11-29T02:09:56.618388+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-11-28T20:58:17.694349+00:00",
+      "checkedAt": "2026-11-29T02:09:56.986484+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-11-28T20:58:18.292215+00:00",
+      "checkedAt": "2026-11-29T02:09:57.477823+00:00",
       "status": "ok"
     }
   ]
