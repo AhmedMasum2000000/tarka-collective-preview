@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T02:19:08.684446+00:00",
+  "checkedAt": "2026-12-01T21:15:59.225503+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-01T02:19:08.684467+00:00",
+      "checkedAt": "2026-12-01T21:15:59.225524+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-01T02:19:10.093492+00:00",
+      "checkedAt": "2026-12-01T21:16:00.444948+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-01T02:19:11.522508+00:00",
+      "checkedAt": "2026-12-01T21:16:02.082487+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-01T02:19:16.967783+00:00",
+      "checkedAt": "2026-12-01T21:16:06.924146+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-01T02:19:19.865763+00:00",
+      "checkedAt": "2026-12-01T21:16:10.260370+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-01T02:19:20.300947+00:00",
+      "checkedAt": "2026-12-01T21:16:12.659979+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,13 +81,20 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-01T02:19:20.537943+00:00",
+      "checkedAt": "2026-12-01T21:16:14.637663+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
     }
   ],
   "headlines": [
+    {
+      "topic": "creator",
+      "title": "How to Build a Digital Marketing Career in Bangladesh: SEO Skills Employers Want - GIS user",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1oNjdhM015QTAxZnJiSUgyaVUzLTJ4WVdQX1NHNEdYSXdTbHR0YVViQkZiY0tJN2x5ZkRTNXdYUENmeHI5VGNIeFotcDRFbjh4TkpDSjBOVDhDT0pKdmQ1YUg2YWhXZnJhVTRlWkVYS1lGQldOYk9nX0k4emoxNjNxRzY0bElr?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 09:04:20 GMT",
+      "source": "GIS user"
+    },
     {
       "topic": "clothing",
       "title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
@@ -111,10 +118,10 @@
     },
     {
       "topic": "clothing",
-      "title": "‘There could be anarchy’: Bangladesh’s garment sector unrest threatens disaster - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLThuTFM3bE9ZTHNoOWhxMkVxdVo3OWdsTjBSaEtxd0JMb1ZOT1RRc1NUY29HVEUxRlN5N3RGZ0JlVWF1c3pUYUVvaHZfLVRNZ0xCRnBJZENpV3AyZ0lwWlhlUVVuT0cySlpPV1ZXS19PSDJ6RHl6UTVtcmk2VVFXQW1jZmpnbDgwQ0U3MmYwUFAyVlJDcUZFcm1sTXltNHlXUDZuSHRkZnpTNzJwTUZHcm9WeWZORmowNjNDaEx5aXdRYUU0MGpKTllJVm9CcWfSAc8BQVVfeXFMTUJXVGxPNmc2aEtEUkJTOGtHdlN0NkFjWFlJbEhiSm1Na3VMeElWVmlSbzRJZmFoY3pCS0MtUERMclBZd0Y2YVpJS0c3bE1tSUxFZVVhWFVTV2hoQmpYSWJSclZhaFg0Y2luYklKS0pDMmRoV2hhdjhSTlVYT3QtcXdqaWRiQ1pueXpTQk95WnNBNkF3R3J0SHlYZUFiMkVnMFBqRkF1S2p3aG91V1VQbnd6b3VwV3pZRFVFQVZpemtRUXVDUldIRkptaFE3TVpz?oc=5",
-      "publishedAt": "Sat, 07 Nov 2026 08:00:00 GMT",
-      "source": "South China Morning Post"
+      "title": "Will Fashion Brands Back Higher Wages in Bangladesh? - WWD",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUhTWG9hd2h6YVpSdkdhM3FWcFJ0QWtOcjVrS0p4V3N4Q2VWY3dYTEpNZ1o1cjJxTi1iNndBQW53ekE1VnQ3WkhxdTFRYnJWYzRWZzd1Y1l6S0xHRnJCcUZzNldHQ1FHb3FVRm4xMmNRYlNpVXJkbjRNdFNxVEl3SGdSZ0VwQmZxQko2N1ZYNlZtcHhxMnhjZTA0ZGFvWHU1RVNzQWU4bWNHQXBoSWFHYk5QTHhtWUZ5RW1ycmJR?oc=5",
+      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "WWD"
     },
     {
       "topic": "clothing",
@@ -146,17 +153,24 @@
     },
     {
       "topic": "games",
-      "title": "I'm a nostalgic millennial, so I rounded up some retro gaming gear you can buy this Cyber Monday - PC Gamer",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejhybzNCMzg5MVc1ZzFuV1BLYjRyVGoxVUgxUWJwZzQxa3I3ZlZsTzJRME5NbmdLS3BsMnoyNExTeS1ad1M1VEU2TzdzYWkzVmpHVzJQZmxVSXhBVDVOTGdKSGd6SGU1QmxsT0w2QXRwRm5xOTN5RVA0X3dFY0lJbm9rRERyUkdqY00tNkxXa2U3dEFVS3k2V0RsMHp2SUtOclV3cmhQZ184MXhic0F6MDh3SURTYWR0SG9MTWdMejdBaUpTTmpr?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 16:15:41 GMT",
-      "source": "PC Gamer"
+      "title": "A Third Of PlayStation 5 Game Discs Don't Fully Work Without A Download - BGR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQld3cHhUOXdDc3lQZ0xMOUVlLUhyQ1RqNk1ZQkg1YjJUMk5teXlkVTVYVUtXQmRheUp1bWdWbDUwZWgtTmk2TGw2amE0NnBuejNJYVNqRHZCWlFtQWdfVnBKd0h3V1YweFY1R1ozcWM1REVoZTFuOUdhUTJKb2dRYw?oc=5",
+      "publishedAt": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "source": "BGR"
     },
     {
       "topic": "games",
-      "title": "My old Android phone now runs my whole retro gaming library on the TV, and it works great with a controller - XDA",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUhJVUJuTEk1T3lkWWppdDdsVzVXblFIbGlaUmh4MnNwbE0yU0VDM0poWkZaUk9Ec3Z5TENMM3RnTDFtLXNKQ2ZhaFc2TktMNm92SFpOTUZKX3FWTUw3LWszbzA4WENJYm5ISGVUQjZtbG1saGpBcmtyaG9UUEZwUktzY0RmdFBGYmJFdHB1aUdMei1UaGVRTzhuWWRST0s2dXdjSXRHbWxmLTA?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 14:00:22 GMT",
-      "source": "XDA"
+      "title": "5 Of The Best Retro Gaming Black Friday Deals Under $50 - SVG",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakVFeDVPMHYzbmFwd01tMGlVUnpaOUR0ZlpReGs0MVB6MDNSRlMxQzdRc21RV29kd2dBTHFQMzVlZnRQUEJTdjA0NERtRmZBcVpVY0c4OE9SbGNiQTVMT05kZk9UYVBvN2JaU0lyN0hlZ1VYRF8xRTFXMS1FTEhESG5vcGdhOGJSVEE?oc=5",
+      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "source": "SVG"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 05:02:59 GMT",
+      "source": "The Daily Star"
     },
     {
       "topic": "agriculture",
@@ -174,45 +188,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Government plans Tk14,000 crore agriculture transformation project - Dhaka Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXk2c2prYVVONGVzcndZdmxhM0p3Zi1yOVhvWTExZ1JhYlVkVUNTWGlEZGRYNzBCVWF4Y3JRck9iYzZSZ3E0eDBDQVNkT2Q5YzhrcDVOVGxUZzZ1S2lOSTllMUhYUjZYNlBPWlM2V3habU9YWi1KblRieUFsaW1rSzNVSDZLTVBQTklVa19GNTZycVpjYWR1bzVKY1RXN1QtclpaU29nbDV3UdIBqgFBVV95cUxQaXk2c2prYVVONGVzcndZdmxhM0p3Zi1yOVhvWTExZ1JhYlVkVUNTWGlEZGRYNzBCVWF4Y3JRck9iYzZSZ3E0eDBDQVNkT2Q5YzhrcDVOVGxUZzZ1S2lOSTllMUhYUjZYNlBPWlM2V3habU9YWi1KblRieUFsaW1rSzNVSDZLTVBQTklVa19GNTZycVpjYWR1bzVKY1RXN1QtclpaU29nbDV3UQ?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 11:54:39 GMT",
+      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 14:00:01 GMT",
+      "source": "Bangladesh Sangbad Sangstha (BSS)"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Bangladesh Investment Forum calls for greater investment in women farmers, agripreneurs - Dhaka Tribune",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWM2RnNNXzZ6UjNKWkUxdXBLcjNoc2tMY1JZR2tnWFBhVENjbmtGb3dveTlTNEtWMXVBcWhvcHk2YTNyUy1pc1NkRnIxWV9UenBmVEd6czYzU2U3aHhVdHQzb1JGR3duS2JPZy03VWJVV21IS3EzZ0V5dGJxOGt2TXEtdGxqMEZXUUJNdXV2eW9zZ3l3TzV6cTk1WGUxSjJNTnFsSVU4X3hiWUcw0gGsAUFVX3lxTFAtYzZGc01fNnpSM0paRTF1cEtyM2hza0xjUllHa2dYUGFUQ2Nua0Zvd295OVM0S1YxdUFxaG9weTZhM3JTLWlzU2RGcjFZX1R6cGZUR3pzNjNTZTdoeFV0dDNvUkZHd25LYk9nLTdVYlVXbUhLcTNnRXl0YnE4a3ZNcS10bGowRldRQk11dXZ5b3NneXdPNXpxOTVYZTFKMk1OcWxJVThfeGJZRzA?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 12:35:03 GMT",
       "source": "Dhaka Tribune"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh achieved remarkable success in agriculture: President - Bonik Barta",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83OGtLN1VsYTZSdW1jX05yZzNyT1ZsR1Y1Z1hYbFU4SmZpdWlxUklSUy1kMzM2NTNqbHh5OXFRczhlem02WUpZTXFISmpONTdmNkhuLXN2bHBXb3h0YjZTekJUUQ?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "Bonik Barta"
-    },
-    {
-      "topic": "agriculture",
-      "title": "India, Sri Lanka, Bangladesh, Maldives launch joint fisheries research network - Investment Guru India",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0s3M1h4WXBlbjh3bW1lWk5lYWM3Y1g0RXczV3NCVjU3NzFST0huenh4RWNSQ1NrWlgta1pvNmcwZ1gzeWV1S1kyYkR3UUNTZ1ZCRGtHRmkwWlZoSmlyN0ZtSnlMUmVrNWczYjBDYTA4U0pGRkVKQmFkbXlHRk5rQWFING5jbVNRODZSQ2tzSTRzYjNtUXhpc3JCY2dxbUpXUzRnd2dfNjQ2bXNjMjBnNFdId1lsVFlaVGxVVGVMdHdXUQ?oc=5",
-      "publishedAt": "Thu, 05 Nov 2026 09:01:54 GMT",
-      "source": "Investment Guru India"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-01T02:19:20.794918+00:00",
+      "checkedAt": "2026-12-01T21:16:19.949520+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-01T02:19:21.325908+00:00",
+      "checkedAt": "2026-12-01T21:16:20.488134+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-01T02:19:21.875558+00:00",
+      "checkedAt": "2026-12-01T21:16:21.017326+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-01T02:19:22.283608+00:00",
+      "checkedAt": "2026-12-01T21:16:21.796482+00:00",
       "status": "ok"
     }
   ]
