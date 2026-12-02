@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T21:15:59.225503+00:00",
+  "checkedAt": "2026-12-02T16:52:22.406842+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-01T21:15:59.225524+00:00",
+      "checkedAt": "2026-12-02T16:52:22.406862+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-01T21:16:00.444948+00:00",
+      "checkedAt": "2026-12-02T16:52:23.677797+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-01T21:16:02.082487+00:00",
+      "checkedAt": "2026-12-02T16:52:25.091544+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-01T21:16:06.924146+00:00",
+      "checkedAt": "2026-12-02T16:52:30.151057+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-01T21:16:10.260370+00:00",
+      "checkedAt": "2026-12-02T16:52:33.440337+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-01T21:16:12.659979+00:00",
+      "checkedAt": "2026-12-02T16:52:33.625696+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-01T21:16:14.637663+00:00",
+      "checkedAt": "2026-12-02T16:52:33.721850+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -125,10 +125,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre"
+      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZBSW5ROFlPY3NMT2FIakdJTlRVSUdtMXk4MVN3cDZqMUtWQW05Y19PZ01abzNrWC16UTBrTDJCbnFQYWlYOVVDVmctRHdfNkNwdzZSLWt1UEg2WF9SdFNiUHlKdjVNUHBhbXY1aWZEc0tkc2hUOVNTa2g0ZWZkUWRrRXRGcWRTSzJ3MWw3UjBEWWVzb0pUX05ybXZNT2J5dTZPM29lcjJLT3BIUDBTcXIwSQ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "The National Law Review"
     },
     {
       "topic": "games",
@@ -146,17 +146,17 @@
     },
     {
       "topic": "games",
+      "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 19:40:53 GMT",
+      "source": "Adafruit"
+    },
+    {
+      "topic": "games",
       "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 23:00:15 GMT",
       "source": "How-To Geek"
-    },
-    {
-      "topic": "games",
-      "title": "A Third Of PlayStation 5 Game Discs Don't Fully Work Without A Download - BGR",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQld3cHhUOXdDc3lQZ0xMOUVlLUhyQ1RqNk1ZQkg1YjJUMk5teXlkVTVYVUtXQmRheUp1bWdWbDUwZWgtTmk2TGw2amE0NnBuejNJYVNqRHZCWlFtQWdfVnBKd0h3V1YweFY1R1ozcWM1REVoZTFuOUdhUTJKb2dRYw?oc=5",
-      "publishedAt": "Sat, 07 Nov 2026 08:00:00 GMT",
-      "source": "BGR"
     },
     {
       "topic": "games",
@@ -188,38 +188,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 14:00:01 GMT",
+      "title": "Bangladesh achieved remarkable success in agriculture: President - Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVmJxMm9CMkdRa1QwckxWTW95eUc2dFVVaHd4UXFHNDhDamF0X3FneV9pS3FUZW96WmdyX3h2cmY3ODZrLXprZFFHd05ZV2p4RzM0?oc=5",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh Investment Forum calls for greater investment in women farmers, agripreneurs - Dhaka Tribune",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWM2RnNNXzZ6UjNKWkUxdXBLcjNoc2tMY1JZR2tnWFBhVENjbmtGb3dveTlTNEtWMXVBcWhvcHk2YTNyUy1pc1NkRnIxWV9UenBmVEd6czYzU2U3aHhVdHQzb1JGR3duS2JPZy03VWJVV21IS3EzZ0V5dGJxOGt2TXEtdGxqMEZXUUJNdXV2eW9zZ3l3TzV6cTk1WGUxSjJNTnFsSVU4X3hiWUcw0gGsAUFVX3lxTFAtYzZGc01fNnpSM0paRTF1cEtyM2hza0xjUllHa2dYUGFUQ2Nua0Zvd295OVM0S1YxdUFxaG9weTZhM3JTLWlzU2RGcjFZX1R6cGZUR3pzNjNTZTdoeFV0dDNvUkZHd25LYk9nLTdVYlVXbUhLcTNnRXl0YnE4a3ZNcS10bGowRldRQk11dXZ5b3NneXdPNXpxOTVYZTFKMk1OcWxJVThfeGJZRzA?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 12:35:03 GMT",
-      "source": "Dhaka Tribune"
+      "title": "‘KRISHIBIR’, Bangladesh’s first agriculture-based mega reality show, officially launches - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82U243SENwX2o5ZkhtVEtOZUg5X0REU25fY1JVb0F3QlZVdUpRUmFURmZwQjhlWEo4QTVoRV9fYUlTM1NBSzFTMUwzd2Y0U3VVLTJ0Mw?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:20:00 GMT",
+      "source": "bdnews24.com"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-01T21:16:19.949520+00:00",
+      "checkedAt": "2026-12-02T16:52:33.823543+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-01T21:16:20.488134+00:00",
+      "checkedAt": "2026-12-02T16:52:34.351445+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-01T21:16:21.017326+00:00",
+      "checkedAt": "2026-12-02T16:52:34.876973+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-01T21:16:21.796482+00:00",
+      "checkedAt": "2026-12-02T16:52:35.361949+00:00",
       "status": "ok"
     }
   ]
