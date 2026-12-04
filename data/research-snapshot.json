@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T09:56:48.443794+00:00",
+  "checkedAt": "2026-12-04T19:10:39.034382+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-04T09:56:48.443809+00:00",
+      "checkedAt": "2026-12-04T19:10:39.034398+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-04T09:56:50.066933+00:00",
+      "checkedAt": "2026-12-04T19:10:41.065660+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-04T09:56:51.574549+00:00",
+      "checkedAt": "2026-12-04T19:10:42.445299+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-04T09:56:56.675050+00:00",
+      "checkedAt": "2026-12-04T19:10:46.910670+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-04T09:56:59.865363+00:00",
+      "checkedAt": "2026-12-04T19:10:50.284890+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-04T09:57:00.150123+00:00",
+      "checkedAt": "2026-12-04T19:10:50.335956+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-04T09:57:00.427294+00:00",
+      "checkedAt": "2026-12-04T19:10:50.394160+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -111,17 +111,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre"
-    },
-    {
-      "topic": "clothing",
       "title": "Bangladesh Agrees to Raise Minimum Wage for Garment Workers After Protests - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUhDS1A5OU9GR3dIRU5HRmJwUlNwZGZsVGg3WjNIcW5Ob3JKWl9acHQ2b0wtQWt0c24zd2lVclRzUDdxT1hGVEM1ck96cmxVb2FxVk8yOFhCUFlZMGdrNzBFVnNKTEdlWWw0RE5rTXdkMHNSYUVCbUF4S1gxYk9VNVhLN01pV2Rubm4zUEN2YVFJTDRj?oc=5",
       "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
       "source": "The New York Times"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "Business and Human Rights Centre"
     },
     {
       "topic": "games",
@@ -146,23 +146,23 @@
     },
     {
       "topic": "games",
-      "title": "5 Of The Best Retro Gaming Black Friday Deals Under $50 - SVG",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakVFeDVPMHYzbmFwd01tMGlVUnpaOUR0ZlpReGs0MVB6MDNSRlMxQzdRc21RV29kd2dBTHFQMzVlZnRQUEJTdjA0NERtRmZBcVpVY0c4OE9SbGNiQTVMT05kZk9UYVBvN2JaU0lyN0hlZ1VYRF8xRTFXMS1FTEhESG5vcGdhOGJSVEE?oc=5",
-      "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "source": "SVG"
-    },
-    {
-      "topic": "games",
       "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 19:40:53 GMT",
       "source": "Adafruit"
     },
     {
+      "topic": "games",
+      "title": "Early Black Friday deal: Play 1000s of retro games with this $90 console - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREdlWXc4XzdTek9paEdyTkVBd09NaDZuSlY4cDNTOEU2VldJNlRGUmUxRUlYWHJmc2lnZ1NoWV9YanRJakFqOUVvQll4ZXluc3pqRjFndEJ5UEVoeHdMeW1Na0EtQzNMU2NjZV9RdUtZdlRSX3VLQWVqY3VUVVpvWVc1aHU0dzE1NXlIU21VSmV3M29PU1FfTFh4aGNkdTRjQmxF?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Mashable"
+    },
+    {
       "topic": "agriculture",
       "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
-      "publishedAt": "Wed, 02 Dec 2026 17:25:07 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 09:13:00 GMT",
       "source": "The Daily Star"
     },
     {
@@ -197,22 +197,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-04T09:57:00.640149+00:00",
+      "checkedAt": "2026-12-04T19:10:50.456317+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-04T09:57:01.159524+00:00",
+      "checkedAt": "2026-12-04T19:10:51.060638+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-04T09:57:01.706142+00:00",
+      "checkedAt": "2026-12-04T19:10:51.392451+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-04T09:57:02.846478+00:00",
+      "checkedAt": "2026-12-04T19:10:51.857038+00:00",
       "status": "ok"
     }
   ]
