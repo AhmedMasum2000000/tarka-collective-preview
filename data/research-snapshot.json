@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T18:51:40.171909+00:00",
+  "checkedAt": "2026-12-04T09:56:48.443794+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-03T18:51:40.171928+00:00",
+      "checkedAt": "2026-12-04T09:56:48.443809+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-03T18:51:41.520826+00:00",
+      "checkedAt": "2026-12-04T09:56:50.066933+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-03T18:51:42.987717+00:00",
+      "checkedAt": "2026-12-04T09:56:51.574549+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-03T18:51:48.148161+00:00",
+      "checkedAt": "2026-12-04T09:56:56.675050+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-03T18:51:51.534168+00:00",
+      "checkedAt": "2026-12-04T09:56:59.865363+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-03T18:52:01.158228+00:00",
+      "checkedAt": "2026-12-04T09:57:00.150123+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-03T18:52:08.848691+00:00",
+      "checkedAt": "2026-12-04T09:57:00.427294+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -111,17 +111,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Will Fashion Brands Back Higher Wages in Bangladesh? - WWD",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUhTWG9hd2h6YVpSdkdhM3FWcFJ0QWtOcjVrS0p4V3N4Q2VWY3dYTEpNZ1o1cjJxTi1iNndBQW53ekE1VnQ3WkhxdTFRYnJWYzRWZzd1Y1l6S0xHRnJCcUZzNldHQ1FHb3FVRm4xMmNRYlNpVXJkbjRNdFNxVEl3SGdSZ0VwQmZxQko2N1ZYNlZtcHhxMnhjZTA0ZGFvWHU1RVNzQWU4bWNHQXBoSWFHYk5QTHhtWUZ5RW1ycmJR?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "source": "WWD"
-    },
-    {
-      "topic": "clothing",
       "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "source": "Business and Human Rights Centre"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh Agrees to Raise Minimum Wage for Garment Workers After Protests - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUhDS1A5OU9GR3dIRU5HRmJwUlNwZGZsVGg3WjNIcW5Ob3JKWl9acHQ2b0wtQWt0c24zd2lVclRzUDdxT1hGVEM1ck96cmxVb2FxVk8yOFhCUFlZMGdrNzBFVnNKTEdlWWw0RE5rTXdkMHNSYUVCbUF4S1gxYk9VNVhLN01pV2Rubm4zUEN2YVFJTDRj?oc=5",
+      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "The New York Times"
     },
     {
       "topic": "games",
@@ -146,31 +146,24 @@
     },
     {
       "topic": "games",
-      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 23:00:15 GMT",
-      "source": "How-To Geek"
-    },
-    {
-      "topic": "games",
       "title": "5 Of The Best Retro Gaming Black Friday Deals Under $50 - SVG",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakVFeDVPMHYzbmFwd01tMGlVUnpaOUR0ZlpReGs0MVB6MDNSRlMxQzdRc21RV29kd2dBTHFQMzVlZnRQUEJTdjA0NERtRmZBcVpVY0c4OE9SbGNiQTVMT05kZk9UYVBvN2JaU0lyN0hlZ1VYRF8xRTFXMS1FTEhESG5vcGdhOGJSVEE?oc=5",
       "publishedAt": "Sat, 21 Nov 2026 08:00:00 GMT",
       "source": "SVG"
     },
     {
-      "topic": "agriculture",
-      "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 05:02:59 GMT",
-      "source": "The Daily Star"
+      "topic": "games",
+      "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 19:40:53 GMT",
+      "source": "Adafruit"
     },
     {
       "topic": "agriculture",
-      "title": "ADB approves $100 million loan for Bangladesh's agriculture sector - bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVlkS05ERUVoNXlxazVEZUFUY1NBZXI4cFQzMlM4WHVuanpCZl80QXc1SmlGQXNHbzItMnROcnhkU1pGMTR0R0k1TmFIUUZtUmF6a09aamhSNkpYenZYTm1uN1FMR0ZhV011eGM1V2JSU3pDcXJWUXZydGEydlYyZjR3N0lTaWRidG9UdG56WkJxNTNOVGFhX05B?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 18:12:17 GMT",
-      "source": "bdglobaltimes.com"
+      "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 17:25:07 GMT",
+      "source": "The Daily Star"
     },
     {
       "topic": "agriculture",
@@ -181,38 +174,45 @@
     },
     {
       "topic": "agriculture",
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
+      "source": "Asia News Network"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100 million loan for Bangladesh's agriculture sector - bdglobaltimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVlkS05ERUVoNXlxazVEZUFUY1NBZXI4cFQzMlM4WHVuanpCZl80QXc1SmlGQXNHbzItMnROcnhkU1pGMTR0R0k1TmFIUUZtUmF6a09aamhSNkpYenZYTm1uN1FMR0ZhV011eGM1V2JSU3pDcXJWUXZydGEydlYyZjR3N0lTaWRidG9UdG56WkJxNTNOVGFhX05B?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 18:12:17 GMT",
+      "source": "bdglobaltimes.com"
+    },
+    {
+      "topic": "agriculture",
       "title": "Solar power can transform Bangladesh's agriculture - The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdklQQjAtbGc1ZmZERlU1Q1BvLWFHWUtvbGRneFZ4Vm9QMXJZalp4SkFYa1E0MnFmMzE5WVowckducjFZX3JuRDlqSWxzRkpPc0E4WHFsNHpfd0YtSzg0Z3liNi0wNUFJQW5kU3JmQ1FxY1czdmlXUndhYWNpSTNvaTBlbFZRTlE0UGxrakxNLTdtUEFxempB?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 18:13:23 GMT",
       "source": "The Financial Express"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh achieved remarkable success in agriculture: President - Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVmJxMm9CMkdRa1QwckxWTW95eUc2dFVVaHd4UXFHNDhDamF0X3FneV9pS3FUZW96WmdyX3h2cmY3ODZrLXprZFFHd05ZV2p4RzM0?oc=5",
-      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-03T18:52:15.088244+00:00",
+      "checkedAt": "2026-12-04T09:57:00.640149+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-03T18:52:15.613428+00:00",
+      "checkedAt": "2026-12-04T09:57:01.159524+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-03T18:52:15.962534+00:00",
+      "checkedAt": "2026-12-04T09:57:01.706142+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-03T18:52:16.377724+00:00",
+      "checkedAt": "2026-12-04T09:57:02.846478+00:00",
       "status": "ok"
     }
   ]
