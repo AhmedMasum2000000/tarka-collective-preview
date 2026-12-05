@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T19:10:39.034382+00:00",
+  "checkedAt": "2026-12-05T01:51:48.695660+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-04T19:10:39.034398+00:00",
+      "checkedAt": "2026-12-05T01:51:48.695671+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-04T19:10:41.065660+00:00",
+      "checkedAt": "2026-12-05T01:51:49.950311+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-04T19:10:42.445299+00:00",
+      "checkedAt": "2026-12-05T01:51:51.254940+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-04T19:10:46.910670+00:00",
+      "checkedAt": "2026-12-05T01:51:55.928427+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-04T19:10:50.284890+00:00",
+      "checkedAt": "2026-12-05T01:51:58.853834+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-04T19:10:50.335956+00:00",
+      "checkedAt": "2026-12-05T01:51:58.962240+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,20 +81,13 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-04T19:10:50.394160+00:00",
+      "checkedAt": "2026-12-05T01:51:59.039895+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
     }
   ],
   "headlines": [
-    {
-      "topic": "clothing",
-      "title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 12:16:00 GMT",
-      "source": "Reuters"
-    },
     {
       "topic": "clothing",
       "title": "Clothing factories shut in Bangladesh as workers strike over pay - BBC",
@@ -115,6 +108,13 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRUhDS1A5OU9GR3dIRU5HRmJwUlNwZGZsVGg3WjNIcW5Ob3JKWl9acHQ2b0wtQWt0c24zd2lVclRzUDdxT1hGVEM1ck96cmxVb2FxVk8yOFhCUFlZMGdrNzBFVnNKTEdlWWw0RE5rTXdkMHNSYUVCbUF4S1gxYk9VNVhLN01pV2Rubm4zUEN2YVFJTDRj?oc=5",
       "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
       "source": "The New York Times"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 16:51:47 GMT",
+      "source": "Reuters"
     },
     {
       "topic": "clothing",
@@ -160,9 +160,16 @@
     },
     {
       "topic": "agriculture",
+      "title": "Why is aquaculture important to Bangladesh’s fish production? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnRadGctcmhWZEFLZUpSMjRfWG9lUmpwTzh4cFVnMWtWRndyM0FNLVJHc2NaWV81dktjeFpRMDNGa1A3d0FvSEYyZjBXWHZpaDU4WWFqWk1XeExWUkRiWS16VHpHRXNsN1FoaUlwVG9ZV09tUTJMekFjcEFuWnhERTRFLTJvU2NrTnFkZl9iN3JGUGt2UElr?oc=5",
+      "publishedAt": "Sat, 07 Nov 2026 07:38:35 GMT",
+      "source": "Britannica"
+    },
+    {
+      "topic": "agriculture",
       "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 09:13:00 GMT",
+      "publishedAt": "Fri, 04 Dec 2026 17:29:04 GMT",
       "source": "The Daily Star"
     },
     {
@@ -174,13 +181,6 @@
     },
     {
       "topic": "agriculture",
-      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
-      "source": "Asia News Network"
-    },
-    {
-      "topic": "agriculture",
       "title": "ADB approves $100 million loan for Bangladesh's agriculture sector - bdglobaltimes.com",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVlkS05ERUVoNXlxazVEZUFUY1NBZXI4cFQzMlM4WHVuanpCZl80QXc1SmlGQXNHbzItMnROcnhkU1pGMTR0R0k1TmFIUUZtUmF6a09aamhSNkpYenZYTm1uN1FMR0ZhV011eGM1V2JSU3pDcXJWUXZydGEydlYyZjR3N0lTaWRidG9UdG56WkJxNTNOVGFhX05B?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 18:12:17 GMT",
@@ -188,31 +188,31 @@
     },
     {
       "topic": "agriculture",
-      "title": "Solar power can transform Bangladesh's agriculture - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdklQQjAtbGc1ZmZERlU1Q1BvLWFHWUtvbGRneFZ4Vm9QMXJZalp4SkFYa1E0MnFmMzE5WVowckducjFZX3JuRDlqSWxzRkpPc0E4WHFsNHpfd0YtSzg0Z3liNi0wNUFJQW5kU3JmQ1FxY1czdmlXUndhYWNpSTNvaTBlbFZRTlE0UGxrakxNLTdtUEFxempB?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 18:13:23 GMT",
-      "source": "The Financial Express"
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
+      "source": "Asia News Network"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-04T19:10:50.456317+00:00",
+      "checkedAt": "2026-12-05T01:51:59.111865+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-04T19:10:51.060638+00:00",
+      "checkedAt": "2026-12-05T01:51:59.852237+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-04T19:10:51.392451+00:00",
+      "checkedAt": "2026-12-05T01:52:00.715844+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-04T19:10:51.857038+00:00",
+      "checkedAt": "2026-12-05T01:52:01.385008+00:00",
       "status": "ok"
     }
   ]
