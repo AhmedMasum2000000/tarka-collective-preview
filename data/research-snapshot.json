@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T01:44:31.555967+00:00",
+  "checkedAt": "2026-12-06T10:28:35.643283+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-06T01:44:31.555978+00:00",
+      "checkedAt": "2026-12-06T10:28:35.643317+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-06T01:44:32.827241+00:00",
+      "checkedAt": "2026-12-06T10:28:36.794476+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-06T01:44:34.441222+00:00",
+      "checkedAt": "2026-12-06T10:28:38.149580+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-06T01:44:39.414394+00:00",
+      "checkedAt": "2026-12-06T10:28:40.278767+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-06T01:44:42.592976+00:00",
+      "checkedAt": "2026-12-06T10:28:43.232805+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-06T01:44:42.714168+00:00",
+      "checkedAt": "2026-12-06T10:28:43.448815+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-06T01:44:42.787059+00:00",
+      "checkedAt": "2026-12-06T10:28:43.482818+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -139,6 +139,13 @@
     },
     {
       "topic": "games",
+      "title": "Early Black Friday deal: Play 1000s of retro games with this $90 console - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREdlWXc4XzdTek9paEdyTkVBd09NaDZuSlY4cDNTOEU2VldJNlRGUmUxRUlYWHJmc2lnZ1NoWV9YanRJakFqOUVvQll4ZXluc3pqRjFndEJ5UEVoeHdMeW1Na0EtQzNMU2NjZV9RdUtZdlRSX3VLQWVqY3VUVVpvWVc1aHU0dzE1NXlIU21VSmV3M29PU1FfTFh4aGNkdTRjQmxF?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "Mashable"
+    },
+    {
+      "topic": "games",
       "title": "Roanoke Starcade and Pinball Museum works to keep retro gaming alive - WSLS",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVERSampldldtWlBLMkdGRXhQM1RrX2poWnVlRFBqZURWTS0tX2U1LTUxM04teVVyajRwbV9PalNJSE51YXozejFhMVJKVFZVOTEtTldrRlc2UGlSeEhhc1RJdjU0dEJDMDhXOUNGWnZybGFjWllGTDJIaVhiVEJmWnlEbEpfcDBETTJNekQzLVB0Yjczcm5WZVkxbTNFdjFGcy1yUUhpdjQteERkd2FPWnBfZw?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
@@ -150,13 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 23:00:15 GMT",
       "source": "How-To Geek"
-    },
-    {
-      "topic": "games",
-      "title": "Bring retro gaming back for $84.97 this Black Friday - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWI4M19nT1c1anFsWGhoaGUxeE16RWE2V3N6X01pdW1Ca25lLVFuUHVSd2R0TG5TUkpXdlE0WVNDQ1BFMnFJZkVTTGJ6ZXpkUUpXeVAwTnJtdGhfVWxPNENoQWRQbGNVdWVvNnl2SkFQWmhVaTAtQmx4R2pzeEUxUUxkTnlqbEcyQ21vc0VNT0lxYUF3OHFwWmIxQmpUaVFIZEFFaVZlbnhvVDBRVkIw?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "Mashable"
     },
     {
       "topic": "agriculture",
@@ -174,10 +174,10 @@
     },
     {
       "topic": "agriculture",
-      "title": "ADB approves $100 million loan for Bangladesh's agriculture sector - bdglobaltimes.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVlkS05ERUVoNXlxazVEZUFUY1NBZXI4cFQzMlM4WHVuanpCZl80QXc1SmlGQXNHbzItMnROcnhkU1pGMTR0R0k1TmFIUUZtUmF6a09aamhSNkpYenZYTm1uN1FMR0ZhV011eGM1V2JSU3pDcXJWUXZydGEydlYyZjR3N0lTaWRidG9UdG56WkJxNTNOVGFhX05B?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 18:12:17 GMT",
-      "source": "bdglobaltimes.com"
+      "title": "Bangladesh's agriculture needs shift towards quality, value addition: Agri experts - The Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
+      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "source": "The Business Standard"
     },
     {
       "topic": "agriculture",
@@ -188,31 +188,31 @@
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh's agriculture needs shift towards quality, value addition: Agri experts - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "source": "The Business Standard"
+      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 14:05:10 GMT",
+      "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-06T01:44:42.855535+00:00",
+      "checkedAt": "2026-12-06T10:28:43.516822+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-06T01:44:43.528624+00:00",
+      "checkedAt": "2026-12-06T10:28:43.931256+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-06T01:44:44.038958+00:00",
+      "checkedAt": "2026-12-06T10:28:44.384183+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-06T01:44:44.510496+00:00",
+      "checkedAt": "2026-12-06T10:28:44.835007+00:00",
       "status": "ok"
     }
   ]
