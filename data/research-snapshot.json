@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T19:19:13.339552+00:00",
+  "checkedAt": "2026-12-06T01:44:31.555967+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-05T19:19:13.339562+00:00",
+      "checkedAt": "2026-12-06T01:44:31.555978+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-05T19:19:14.553128+00:00",
+      "checkedAt": "2026-12-06T01:44:32.827241+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-05T19:19:15.948604+00:00",
+      "checkedAt": "2026-12-06T01:44:34.441222+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-05T19:19:20.752845+00:00",
+      "checkedAt": "2026-12-06T01:44:39.414394+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-05T19:19:24.066442+00:00",
+      "checkedAt": "2026-12-06T01:44:42.592976+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-05T19:19:24.272453+00:00",
+      "checkedAt": "2026-12-06T01:44:42.714168+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-05T19:19:24.497017+00:00",
+      "checkedAt": "2026-12-06T01:44:42.787059+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -146,23 +146,30 @@
     },
     {
       "topic": "games",
-      "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 19:40:53 GMT",
-      "source": "Adafruit"
-    },
-    {
-      "topic": "games",
       "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 23:00:15 GMT",
       "source": "How-To Geek"
     },
     {
+      "topic": "games",
+      "title": "Bring retro gaming back for $84.97 this Black Friday - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWI4M19nT1c1anFsWGhoaGUxeE16RWE2V3N6X01pdW1Ca25lLVFuUHVSd2R0TG5TUkpXdlE0WVNDQ1BFMnFJZkVTTGJ6ZXpkUUpXeVAwTnJtdGhfVWxPNENoQWRQbGNVdWVvNnl2SkFQWmhVaTAtQmx4R2pzeEUxUUxkTnlqbEcyQ21vc0VNT0lxYUF3OHFwWmIxQmpUaVFIZEFFaVZlbnhvVDBRVkIw?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "Mashable"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Which crops besides rice are important to Bangladesh’s agriculture? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDZJY2hKOWtDOTF6TjF1UjRHVUQwanZZUXpsVmhNNzM3MVdMMjZoa3kyUzRQcXZ1WnQ0LUozTkVnVXlrV1hIYTRzNXh0WmpoLXVBTUJrUlBVXzE0aGl5Rm1ROFJXY19LT1RHeTAybnIzRTVqUUNSRFZDbDBnWjN6blg4MkhuVGhIQi1zNV9JcFZvUWxMQzJCS0RtLXJnbU0?oc=5",
+      "publishedAt": "Sat, 07 Nov 2026 05:53:39 GMT",
+      "source": "Britannica"
+    },
+    {
       "topic": "agriculture",
       "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 07:59:59 GMT",
+      "publishedAt": "Mon, 30 Nov 2026 17:25:47 GMT",
       "source": "The Daily Star"
     },
     {
@@ -185,34 +192,27 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
       "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
       "source": "The Business Standard"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 14:05:10 GMT",
-      "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-05T19:19:24.615346+00:00",
+      "checkedAt": "2026-12-06T01:44:42.855535+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-05T19:19:25.219809+00:00",
+      "checkedAt": "2026-12-06T01:44:43.528624+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-05T19:19:25.798973+00:00",
+      "checkedAt": "2026-12-06T01:44:44.038958+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-05T19:19:26.427885+00:00",
+      "checkedAt": "2026-12-06T01:44:44.510496+00:00",
       "status": "ok"
     }
   ]
