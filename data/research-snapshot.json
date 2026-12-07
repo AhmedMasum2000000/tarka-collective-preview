@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T01:54:22.059534+00:00",
+  "checkedAt": "2026-12-07T11:39:58.098476+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-07T01:54:22.059553+00:00",
+      "checkedAt": "2026-12-07T11:39:58.098489+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-07T01:54:23.411483+00:00",
+      "checkedAt": "2026-12-07T11:39:59.308779+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-07T01:54:24.864019+00:00",
+      "checkedAt": "2026-12-07T11:40:00.666131+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-07T01:54:30.075008+00:00",
+      "checkedAt": "2026-12-07T11:40:05.672191+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-07T01:54:33.262841+00:00",
+      "checkedAt": "2026-12-07T11:40:08.562812+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,16 +71,17 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-07T01:54:33.840191+00:00",
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "checkedAt": "2026-12-07T11:40:08.645165+00:00",
+      "status": "ok",
+      "value": 175686899,
+      "year": "2025"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-07T01:54:51.906534+00:00",
+      "checkedAt": "2026-12-07T11:40:08.699830+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -103,10 +104,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdCRmV4WFV3cFY3dV9seXdzcDlOYnBBay0wWXh4R3BzRHZnWmJ3SWFyVW0tV09TQ1VQNTBsWENaekNWMGtFQUVNUzhjZmozSGxBbHZpS183TU5lSTR4c0tDQTJOUWpmRVUwWnd4U0tiNDR2cVB1NFZ4UExqQzBSOEx5UFExcENObUEyVjlWOUFJMENTSWI0TUl1ZHd2VDNjcnZGYUp0SFF5Y3p10gGyAUFVX3lxTFBLMzUxRS1yV2NhcWJIMmVfSWVwLVBidDdwaXM2eUw2Y2dsNXY4SWVSWXRPTUgyVkJ2a1Jhc1A3OElwX3pUVXRjSnU0c3d0aWkyOVJjOE1FRVNaMWxrMlNKQjI1R0lzV1Q0VENuM1NETW1pMmdnNnhWY05JVnlkVVc1eGJHb0k0REV1YTBlRXdDRlFvUkFyQks0MVhHS3FEQUF5b29FdWJYVWxlYk1OQWNOVUE?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 04:31:05 GMT",
+      "source": "ABC News - Breaking News, Latest News and"
     },
     {
       "topic": "clothing",
@@ -117,10 +118,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZBSW5ROFlPY3NMT2FIakdJTlRVSUdtMXk4MVN3cDZqMUtWQW05Y19PZ01abzNrWC16UTBrTDJCbnFQYWlYOVVDVmctRHdfNkNwdzZSLWt1UEg2WF9SdFNiUHlKdjVNUHBhbXY1aWZEc0tkc2hUOVNTa2g0ZWZkUWRrRXRGcWRTSzJ3MWw3UjBEWWVzb0pUX05ybXZNT2J5dTZPM29lcjJLT3BIUDBTcXIwSQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "The National Law Review"
+      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "Business and Human Rights Centre"
     },
     {
       "topic": "games",
@@ -159,13 +160,6 @@
     },
     {
       "topic": "agriculture",
-      "title": "Which crops besides rice are important to Bangladesh’s agriculture? - Britannica",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDZJY2hKOWtDOTF6TjF1UjRHVUQwanZZUXpsVmhNNzM3MVdMMjZoa3kyUzRQcXZ1WnQ0LUozTkVnVXlrV1hIYTRzNXh0WmpoLXVBTUJrUlBVXzE0aGl5Rm1ROFJXY19LT1RHeTAybnIzRTVqUUNSRFZDbDBnWjN6blg4MkhuVGhIQi1zNV9JcFZvUWxMQzJCS0RtLXJnbU0?oc=5",
-      "publishedAt": "Sat, 07 Nov 2026 05:53:39 GMT",
-      "source": "Britannica"
-    },
-    {
-      "topic": "agriculture",
       "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 17:25:47 GMT",
@@ -173,17 +167,24 @@
     },
     {
       "topic": "agriculture",
-      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
-      "source": "Asia News Network"
-    },
-    {
-      "topic": "agriculture",
       "title": "Bangladesh's agriculture needs shift towards quality, value addition: Agri experts - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
       "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
       "source": "The Business Standard"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100 million loan for Bangladesh's agriculture sector - bdglobaltimes.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSVlkS05ERUVoNXlxazVEZUFUY1NBZXI4cFQzMlM4WHVuanpCZl80QXc1SmlGQXNHbzItMnROcnhkU1pGMTR0R0k1TmFIUUZtUmF6a09aamhSNkpYenZYTm1uN1FMR0ZhV011eGM1V2JSU3pDcXJWUXZydGEydlYyZjR3N0lTaWRidG9UdG56WkJxNTNOVGFhX05B?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 18:12:17 GMT",
+      "source": "bdglobaltimes.com"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
+      "source": "Asia News Network"
     },
     {
       "topic": "agriculture",
@@ -196,22 +197,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-07T01:54:52.384581+00:00",
+      "checkedAt": "2026-12-07T11:40:08.780808+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-07T01:54:52.945044+00:00",
+      "checkedAt": "2026-12-07T11:40:09.247134+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-07T01:54:53.552961+00:00",
+      "checkedAt": "2026-12-07T11:40:09.776199+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-07T01:54:54.090284+00:00",
+      "checkedAt": "2026-12-07T11:40:10.231416+00:00",
       "status": "ok"
     }
   ]
