@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T02:09:14.552088+00:00",
+  "checkedAt": "2026-12-08T13:20:17.847716+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-08T02:09:14.552100+00:00",
+      "checkedAt": "2026-12-08T13:20:17.847730+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-08T02:09:15.886981+00:00",
+      "checkedAt": "2026-12-08T13:20:19.104942+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-08T02:09:17.277143+00:00",
+      "checkedAt": "2026-12-08T13:20:20.453504+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-08T02:09:22.588111+00:00",
+      "checkedAt": "2026-12-08T13:20:23.982070+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-08T02:09:25.964065+00:00",
+      "checkedAt": "2026-12-08T13:20:27.197398+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,17 +71,16 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-08T02:09:28.229673+00:00",
-      "status": "ok",
-      "value": 175686899,
-      "year": "2025"
+      "checkedAt": "2026-12-08T13:20:32.300379+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-08T02:09:29.223064+00:00",
+      "checkedAt": "2026-12-08T13:20:50.323650+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -97,17 +96,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre"
-    },
-    {
-      "topic": "clothing",
       "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 16:51:47 GMT",
       "source": "Reuters"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
+      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "Business and Human Rights Centre"
     },
     {
       "topic": "clothing",
@@ -118,10 +117,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Clothing factories shut in Bangladesh as workers strike over pay - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2NZMDhqUVNOVlp2OEZ6Wk1BWllEamZCY09rNnJfTTZhek9pZXIzZUxWU3Zlc1J3ZWxoOFZaWm44NXp5MHVfQXU5akRnMUNhd1pBY2JRUHFLV1NwQVhnZWpNTzNQNGhSRDlxd00zc2k1TkVESUNCVC1LbUZTQ3NrTTFTS250emttUkZYdVRna05UNElz?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTRKTkdocnFsZ05lMUtQb0hhMFBaR285X3J6MTYxNnI2bnZORzc5bHNTTW1SSlhMUS1ERzJreHoweGlnSnhzdlV0MDBVNG1kdUJoOUhHT2JrLVg2X1lkaFN2T0NPZGhEQ2FNUG93YmRTVTdRejJzdTB4R2pNS2VhMk9jRWdFUGY1UXF1Rmxfc3dfYjlGVGxpd0liUDFpX1VTMkJrUGhKYTBrSGNDQjBIbDkxaVVJSnJGdE9GRGE4TnRJalhBeHNtZnA4a0tUU0FMd3JZTVpTdE5sQVhyem41djBpY2YxS0QwVERLNGVxWUVuRDZxbUFZeVVrVGFsa25Za19kSGRJV2UtNHQxUWs3bm5obng?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
+      "source": "Bozeman Daily Chronicle"
     },
     {
       "topic": "games",
@@ -139,17 +138,17 @@
     },
     {
       "topic": "games",
+      "title": "Bring retro gaming back for $84.97 this Black Friday - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWI4M19nT1c1anFsWGhoaGUxeE16RWE2V3N6X01pdW1Ca25lLVFuUHVSd2R0TG5TUkpXdlE0WVNDQ1BFMnFJZkVTTGJ6ZXpkUUpXeVAwTnJtdGhfVWxPNENoQWRQbGNVdWVvNnl2SkFQWmhVaTAtQmx4R2pzeEUxUUxkTnlqbEcyQ21vc0VNT0lxYUF3OHFwWmIxQmpUaVFIZEFFaVZlbnhvVDBRVkIw?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "Mashable"
+    },
+    {
+      "topic": "games",
       "title": "Roanoke Starcade and Pinball Museum works to keep retro gaming alive - WSLS",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVERSampldldtWlBLMkdGRXhQM1RrX2poWnVlRFBqZURWTS0tX2U1LTUxM04teVVyajRwbV9PalNJSE51YXozejFhMVJKVFZVOTEtTldrRlc2UGlSeEhhc1RJdjU0dEJDMDhXOUNGWnZybGFjWllGTDJIaVhiVEJmWnlEbEpfcDBETTJNekQzLVB0Yjczcm5WZVkxbTNFdjFGcy1yUUhpdjQteERkd2FPWnBfZw?oc=5",
       "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
       "source": "WSLS"
-    },
-    {
-      "topic": "games",
-      "title": "8 retro gaming distros and frontends that eliminate manual setup - How-To Geek",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUEzR1A3amZqNUNtb05INDdCV0JNNmpSMW1uYnZmUUtCY0pUTHdRUElwblkybGh0NEJwbHBQRV8yNVJONmtfWGNCZWg4UWVUWUY2elladWl3eHBUTS1DTmU0RUxfUkd0QlZYNGx5Vk9sdTBVYXN5STh4WFJEZzVBN3NaZjl4UEk?oc=5",
-      "publishedAt": "Sun, 22 Nov 2026 08:00:00 GMT",
-      "source": "How-To Geek"
     },
     {
       "topic": "games",
@@ -169,7 +168,7 @@
       "topic": "agriculture",
       "title": "Bangladesh's agriculture needs shift towards quality, value addition: Agri experts - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Sun, 15 Nov 2026 15:12:19 GMT",
       "source": "The Business Standard"
     },
     {
@@ -181,38 +180,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "South China Morning Post"
-    },
-    {
-      "topic": "agriculture",
       "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 14:05:10 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxTEtjNDF4M21vdC1jRFdkdWJPLV9DaUh4TkltQ3hrbnEtZ3RKb05NdUw2X0dLQ1VVcVNQSlVPNFNjTkFTS09aWGxDVmU1ZjBaODRZZjNpb2FHRE95QWc?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 10:44:59 GMT",
+      "source": "Jagonews24"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-08T02:09:30.339987+00:00",
+      "checkedAt": "2026-12-08T13:20:52.967337+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-08T02:09:30.893883+00:00",
+      "checkedAt": "2026-12-08T13:20:53.445314+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-08T02:09:31.552316+00:00",
+      "checkedAt": "2026-12-08T13:20:53.979311+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-08T02:09:32.098559+00:00",
+      "checkedAt": "2026-12-08T13:20:54.429023+00:00",
       "status": "ok"
     }
   ]
