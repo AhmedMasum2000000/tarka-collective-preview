@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T13:20:17.847716+00:00",
+  "checkedAt": "2026-12-09T00:47:47.014561+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-08T13:20:17.847730+00:00",
+      "checkedAt": "2026-12-09T00:47:47.014575+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-08T13:20:19.104942+00:00",
+      "checkedAt": "2026-12-09T00:47:48.323407+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-08T13:20:20.453504+00:00",
+      "checkedAt": "2026-12-09T00:47:49.785063+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-08T13:20:23.982070+00:00",
+      "checkedAt": "2026-12-09T00:47:54.781817+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-08T13:20:27.197398+00:00",
+      "checkedAt": "2026-12-09T00:47:58.145827+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,16 +71,17 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-08T13:20:32.300379+00:00",
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "checkedAt": "2026-12-09T00:47:58.514583+00:00",
+      "status": "ok",
+      "value": 175686899,
+      "year": "2025"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-08T13:20:50.323650+00:00",
+      "checkedAt": "2026-12-09T00:47:58.837277+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -103,24 +104,24 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt; incl. co. comments - Business and Human Rights Centre",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
-      "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "source": "Business and Human Rights Centre"
-    },
-    {
-      "topic": "clothing",
-      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZBSW5ROFlPY3NMT2FIakdJTlRVSUdtMXk4MVN3cDZqMUtWQW05Y19PZ01abzNrWC16UTBrTDJCbnFQYWlYOVVDVmctRHdfNkNwdzZSLWt1UEg2WF9SdFNiUHlKdjVNUHBhbXY1aWZEc0tkc2hUOVNTa2g0ZWZkUWRrRXRGcWRTSzJ3MWw3UjBEWWVzb0pUX05ybXZNT2J5dTZPM29lcjJLT3BIUDBTcXIwSQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "The National Law Review"
-    },
-    {
-      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Bozeman Daily Chronicle",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTRKTkdocnFsZ05lMUtQb0hhMFBaR285X3J6MTYxNnI2bnZORzc5bHNTTW1SSlhMUS1ERzJreHoweGlnSnhzdlV0MDBVNG1kdUJoOUhHT2JrLVg2X1lkaFN2T0NPZGhEQ2FNUG93YmRTVTdRejJzdTB4R2pNS2VhMk9jRWdFUGY1UXF1Rmxfc3dfYjlGVGxpd0liUDFpX1VTMkJrUGhKYTBrSGNDQjBIbDkxaVVJSnJGdE9GRGE4TnRJalhBeHNtZnA4a0tUU0FMd3JZTVpTdE5sQVhyem41djBpY2YxS0QwVERLNGVxWUVuRDZxbUFZeVVrVGFsa25Za19kSGRJV2UtNHQxUWs3bm5obng?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
       "source": "Bozeman Daily Chronicle"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmhUc3FLOXEzc3VieElsUk1RcUszSU5sdC10cmNVSFF3MmowSTNHYWl5VGhrblprNG54alg2ODFTQ1hWVWItdldOMmRDdmpOajl5UU1OczM4R0xWUGFGVmlJMjk5NXAzX3NLcWRfZ2FFUnJZNTBKR00zOFBEZlg0UTNhWWN2Rjl6T21acWRUcHlQWVRuSzd1eGlnR1VKZ0gtblQxcERBY1ZUYnVtUUlQTTFMeDhTR0xyYzNndjhnalF5MGJ3c3lSSFZNTF9MZw?oc=5",
+      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "The Columbus Dispatch"
+    },
+    {
+      "topic": "clothing",
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWGFfeFBnOGxGemt0U01EaExQajRnTlQ4V1MwcG1PRm1ObkduNjM0WHJPZWxBSHhfVWFTdW5fVHphdjJmUW5XeUdWc3BrTnNZQlBObmxWdHpZb1p4UWtWcjQybkJ1RXBibWJwRGJ1UlJ3YmRFMERkcTM2eG85N25zU21SanNwSF9SUkxpaWdydFdITFRvYWhMeW10VG5mMFFCZ3BGMnl4XzZyVGtNN3lSZG9ENVZkZlQxcGRwVVBhTTA0alltaDJvZjk2VWRSWWdwS2psRVB1bGlaSUUtOGRpMGtGY2wyaFhVMHNSc3psaldZaEFqTFFZZURDYWd0MmxIaXVpY2UtSjRZUkE?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
+      "source": "Ottumwa Courier"
     },
     {
       "topic": "games",
@@ -138,9 +139,9 @@
     },
     {
       "topic": "games",
-      "title": "Bring retro gaming back for $84.97 this Black Friday - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWI4M19nT1c1anFsWGhoaGUxeE16RWE2V3N6X01pdW1Ca25lLVFuUHVSd2R0TG5TUkpXdlE0WVNDQ1BFMnFJZkVTTGJ6ZXpkUUpXeVAwTnJtdGhfVWxPNENoQWRQbGNVdWVvNnl2SkFQWmhVaTAtQmx4R2pzeEUxUUxkTnlqbEcyQ21vc0VNT0lxYUF3OHFwWmIxQmpUaVFIZEFFaVZlbnhvVDBRVkIw?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "title": "Early Black Friday deal: Play 1000s of retro games with this $90 console - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREdlWXc4XzdTek9paEdyTkVBd09NaDZuSlY4cDNTOEU2VldJNlRGUmUxRUlYWHJmc2lnZ1NoWV9YanRJakFqOUVvQll4ZXluc3pqRjFndEJ5UEVoeHdMeW1Na0EtQzNMU2NjZV9RdUtZdlRSX3VLQWVqY3VUVVpvWVc1aHU0dzE1NXlIU21VSmV3M29PU1FfTFh4aGNkdTRjQmxF?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "Mashable"
     },
     {
@@ -180,38 +181,38 @@
     },
     {
       "topic": "agriculture",
+      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "South China Morning Post"
+    },
+    {
+      "topic": "agriculture",
       "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 14:05:10 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
-    },
-    {
-      "topic": "agriculture",
-      "title": "ADB approves $100m loan for Bangladesh’s agriculture sector - Jagonews24",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxTEtjNDF4M21vdC1jRFdkdWJPLV9DaUh4TkltQ3hrbnEtZ3RKb05NdUw2X0dLQ1VVcVNQSlVPNFNjTkFTS09aWGxDVmU1ZjBaODRZZjNpb2FHRE95QWc?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 10:44:59 GMT",
-      "source": "Jagonews24"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-08T13:20:52.967337+00:00",
+      "checkedAt": "2026-12-09T00:47:59.107496+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-08T13:20:53.445314+00:00",
+      "checkedAt": "2026-12-09T00:47:59.628561+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-08T13:20:53.979311+00:00",
+      "checkedAt": "2026-12-09T00:48:00.393104+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-08T13:20:54.429023+00:00",
+      "checkedAt": "2026-12-09T00:48:00.981145+00:00",
       "status": "ok"
     }
   ]
