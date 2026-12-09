@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T00:47:47.014561+00:00",
+  "checkedAt": "2026-12-09T12:51:53.535094+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-09T00:47:47.014575+00:00",
+      "checkedAt": "2026-12-09T12:51:53.535111+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-09T00:47:48.323407+00:00",
+      "checkedAt": "2026-12-09T12:51:54.704753+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-09T00:47:49.785063+00:00",
+      "checkedAt": "2026-12-09T12:51:56.073132+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-09T00:47:54.781817+00:00",
+      "checkedAt": "2026-12-09T12:51:58.018190+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-09T00:47:58.145827+00:00",
+      "checkedAt": "2026-12-09T12:52:01.231565+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-09T00:47:58.514583+00:00",
+      "checkedAt": "2026-12-09T12:52:01.293185+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-09T00:47:58.837277+00:00",
+      "checkedAt": "2026-12-09T12:52:01.344387+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -111,17 +111,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmhUc3FLOXEzc3VieElsUk1RcUszSU5sdC10cmNVSFF3MmowSTNHYWl5VGhrblprNG54alg2ODFTQ1hWVWItdldOMmRDdmpOajl5UU1OczM4R0xWUGFGVmlJMjk5NXAzX3NLcWRfZ2FFUnJZNTBKR00zOFBEZlg0UTNhWWN2Rjl6T21acWRUcHlQWVRuSzd1eGlnR1VKZ0gtblQxcERBY1ZUYnVtUUlQTTFMeDhTR0xyYzNndjhnalF5MGJ3c3lSSFZNTF9MZw?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "source": "The Columbus Dispatch"
-    },
-    {
-      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Ottumwa Courier",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWGFfeFBnOGxGemt0U01EaExQajRnTlQ4V1MwcG1PRm1ObkduNjM0WHJPZWxBSHhfVWFTdW5fVHphdjJmUW5XeUdWc3BrTnNZQlBObmxWdHpZb1p4UWtWcjQybkJ1RXBibWJwRGJ1UlJ3YmRFMERkcTM2eG85N25zU21SanNwSF9SUkxpaWdydFdITFRvYWhMeW10VG5mMFFCZ3BGMnl4XzZyVGtNN3lSZG9ENVZkZlQxcGRwVVBhTTA0alltaDJvZjk2VWRSWWdwS2psRVB1bGlaSUUtOGRpMGtGY2wyaFhVMHNSc3psaldZaEFqTFFZZURDYWd0MmxIaXVpY2UtSjRZUkE?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
       "source": "Ottumwa Courier"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVmhUc3FLOXEzc3VieElsUk1RcUszSU5sdC10cmNVSFF3MmowSTNHYWl5VGhrblprNG54alg2ODFTQ1hWVWItdldOMmRDdmpOajl5UU1OczM4R0xWUGFGVmlJMjk5NXAzX3NLcWRfZ2FFUnJZNTBKR00zOFBEZlg0UTNhWWN2Rjl6T21acWRUcHlQWVRuSzd1eGlnR1VKZ0gtblQxcERBY1ZUYnVtUUlQTTFMeDhTR0xyYzNndjhnalF5MGJ3c3lSSFZNTF9MZw?oc=5",
+      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "The Columbus Dispatch"
     },
     {
       "topic": "games",
@@ -132,17 +132,17 @@
     },
     {
       "topic": "games",
-      "title": "The most popular retro gaming handheld is still at its Black Friday price – but it won't be for long - T3",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFpGUnEwdHIyTi1nVlBwSXcxSE1WZ0ZOWjQzMXdEek82M2ROaWhYTzlnV3Fkanc2NjRXS3VjbUFkSFM0Z3pmS29Rdms5M3JtYm8tRGJXNURBVE9pV3Q5c1l0RThGc0NjYU5UZ2xzTmFJYll1eEtwZ3YxaVVGcDFKQ2wzdVh4YjlsWlI0b0hwN01FaklISktCd2dnNngtYzI4WnlOOWh0dThQXzFobk90MnB0alV5T2hmTWlUQmdvVzZWVE52YU0yWUxhUGx5dzgxVVVB?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
-      "source": "T3"
-    },
-    {
-      "topic": "games",
       "title": "Early Black Friday deal: Play 1000s of retro games with this $90 console - Mashable",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREdlWXc4XzdTek9paEdyTkVBd09NaDZuSlY4cDNTOEU2VldJNlRGUmUxRUlYWHJmc2lnZ1NoWV9YanRJakFqOUVvQll4ZXluc3pqRjFndEJ5UEVoeHdMeW1Na0EtQzNMU2NjZV9RdUtZdlRSX3VLQWVqY3VUVVpvWVc1aHU0dzE1NXlIU21VSmV3M29PU1FfTFh4aGNkdTRjQmxF?oc=5",
       "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "Mashable"
+    },
+    {
+      "topic": "games",
+      "title": "The most popular retro gaming handheld is still at its Black Friday price – but it won't be for long - T3",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFpGUnEwdHIyTi1nVlBwSXcxSE1WZ0ZOWjQzMXdEek82M2ROaWhYTzlnV3Fkanc2NjRXS3VjbUFkSFM0Z3pmS29Rdms5M3JtYm8tRGJXNURBVE9pV3Q5c1l0RThGc0NjYU5UZ2xzTmFJYll1eEtwZ3YxaVVGcDFKQ2wzdVh4YjlsWlI0b0hwN01FaklISktCd2dnNngtYzI4WnlOOWh0dThQXzFobk90MnB0alV5T2hmTWlUQmdvVzZWVE52YU0yWUxhUGx5dzgxVVVB?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "source": "T3"
     },
     {
       "topic": "games",
@@ -157,63 +157,29 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2Z1V2p5a1FHY1RwUVBwM1VGRzJLdWc4dXgzVlltWTFxOVdnWVIxUlBYbEhFMVJSeTQ3b0xZVUVyMGdBMzA3RDNubHlESEZWczlnaFJ5WHVxU0NiSlVJVXJqdjRhV2FTR3d0Mlg5SG9JZWRqY2JncE83RFU5VkpqZDZwNVFOakRiVFJ6dUNHYTBkQzhJQ1dmOV9RM2Q?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 17:00:05 GMT",
       "source": "GameSpace.com"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh could lose 30% of farmland to climate threats - The Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 17:25:47 GMT",
-      "source": "The Daily Star"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh's agriculture needs shift towards quality, value addition: Agri experts - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamdxODVnNFdOVU1mVEhiT1hzOGViSng3bFlFX1VkUzlWVGpKakxJSHhLRTFvNVBySzVCME9wa0xJVTI3Rm5FbTlad1JxdC1fSmdoa0swWlVDeE1lLXJNQXUxVU9pcFBDYlVub1g0UGNIXzlzZWVmWjVESEUyREM3c25lekZlNEpHbkNHdm1fbC12TllqM3RSbFcxZHc4MzhMa203THpiVnd1WUtQX3k2b2lkLWFCWFkycm1RMFYwZU4?oc=5",
-      "publishedAt": "Sun, 15 Nov 2026 15:12:19 GMT",
-      "source": "The Business Standard"
-    },
-    {
-      "topic": "agriculture",
-      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 02:20:06 GMT",
-      "source": "Asia News Network"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "South China Morning Post"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy - Bangladesh Sangbad Sangstha (BSS)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 14:05:10 GMT",
-      "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-09T00:47:59.107496+00:00",
+      "checkedAt": "2026-12-09T12:52:01.385535+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-09T00:47:59.628561+00:00",
+      "checkedAt": "2026-12-09T12:52:01.830729+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-09T00:48:00.393104+00:00",
+      "checkedAt": "2026-12-09T12:52:02.332141+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-09T00:48:00.981145+00:00",
-      "status": "ok"
+      "checkedAt": "2026-12-09T12:52:02.782132+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
