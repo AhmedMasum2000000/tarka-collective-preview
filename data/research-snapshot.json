@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T19:50:54.559406+00:00",
+  "checkedAt": "2026-12-11T10:19:28.031739+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-10T19:50:54.559419+00:00",
+      "checkedAt": "2026-12-11T10:19:28.031751+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-10T19:50:55.790909+00:00",
+      "checkedAt": "2026-12-11T10:19:29.354464+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-10T19:50:57.238592+00:00",
+      "checkedAt": "2026-12-11T10:19:30.797700+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-10T19:51:02.044912+00:00",
+      "checkedAt": "2026-12-11T10:19:35.442918+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-10T19:51:05.417081+00:00",
+      "checkedAt": "2026-12-11T10:19:38.776984+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-10T19:51:05.534423+00:00",
+      "checkedAt": "2026-12-11T10:19:50.253935+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-10T19:51:05.635641+00:00",
+      "checkedAt": "2026-12-11T10:20:00.760240+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -89,39 +89,39 @@
   ],
   "headlines": [
     {
-      "topic": "clothing",
-      "title": "Clothing factories shut in Bangladesh as workers strike over pay - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13WjJDOU1rc2cxSGd2NkIwN1VxbUZJSXRSUFJmVzVzU3VmOVlheTRqd0JPb2tZYzZlTTcyT3Bhb2lmN1BvclI1V1JYYW02emFZTG9Xcno5cmc5S1U?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "BBC"
+      "topic": "games",
+      "title": "A Guide to Portland Retro Gaming Expo - travelportland.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XUTRjUjdoTWxQLWVrME16TXhHLTg1SmMyaUMzSUF4bUYtTVVndTN0UGR4MW8zS2ViZkFmZ0xyZXp1YWtnSFFqOW9oX2xHYTRma0lqcG9kMk5HXzZob3ZJLTZYYVhDaE0?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "travelportland.com"
     },
     {
-      "topic": "clothing",
-      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Reuters"
+      "topic": "games",
+      "title": "Bring retro gaming back for $84.97 this Black Friday - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWI4M19nT1c1anFsWGhoaGUxeE16RWE2V3N6X01pdW1Ca25lLVFuUHVSd2R0TG5TUkpXdlE0WVNDQ1BFMnFJZkVTTGJ6ZXpkUUpXeVAwTnJtdGhfVWxPNENoQWRQbGNVdWVvNnl2SkFQWmhVaTAtQmx4R2pzeEUxUUxkTnlqbEcyQ21vc0VNT0lxYUF3OHFwWmIxQmpUaVFIZEFFaVZlbnhvVDBRVkIw?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "Mashable"
     },
     {
-      "topic": "clothing",
-      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZBSW5ROFlPY3NMT2FIakdJTlRVSUdtMXk4MVN3cDZqMUtWQW05Y19PZ01abzNrWC16UTBrTDJCbnFQYWlYOVVDVmctRHdfNkNwdzZSLWt1UEg2WF9SdFNiUHlKdjVNUHBhbXY1aWZEc0tkc2hUOVNTa2g0ZWZkUWRrRXRGcWRTSzJ3MWw3UjBEWWVzb0pUX05ybXZNT2J5dTZPM29lcjJLT3BIUDBTcXIwSQ?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "The National Law Review"
+      "topic": "games",
+      "title": "Roanoke Starcade and Pinball Museum works to keep retro gaming alive - WSLS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVERSampldldtWlBLMkdGRXhQM1RrX2poWnVlRFBqZURWTS0tX2U1LTUxM04teVVyajRwbV9PalNJSE51YXozejFhMVJKVFZVOTEtTldrRlc2UGlSeEhhc1RJdjU0dEJDMDhXOUNGWnZybGFjWllGTDJIaVhiVEJmWnlEbEpfcDBETTJNekQzLVB0Yjczcm5WZVkxbTNFdjFGcy1yUUhpdjQteERkd2FPWnBfZw?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "WSLS"
     },
     {
-      "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTRKTkdocnFsZ05lMUtQb0hhMFBaR285X3J6MTYxNnI2bnZORzc5bHNTTW1SSlhMUS1ERzJreHoweGlnSnhzdlV0MDBVNG1kdUJoOUhHT2JrLVg2X1lkaFN2T0NPZGhEQ2FNUG93YmRTVTdRejJzdTB4R2pNS2VhMk9jRWdFUGY1UXF1Rmxfc3dfYjlGVGxpd0liUDFpX1VTMkJrUGhKYTBrSGNDQjBIbDkxaVVJSnJGdE9GRGE4TnRJalhBeHNtZnA4a0tUU0FMd3JZTVpTdE5sQVhyem41djBpY2YxS0QwVERLNGVxWUVuRDZxbUFZeVVrVGFsa25Za19kSGRJV2UtNHQxUWs3bm5obng?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
-      "source": "Bozeman Daily Chronicle"
+      "topic": "games",
+      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "source": "How-To Geek"
     },
     {
-      "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWGFfeFBnOGxGemt0U01EaExQajRnTlQ4V1MwcG1PRm1ObkduNjM0WHJPZWxBSHhfVWFTdW5fVHphdjJmUW5XeUdWc3BrTnNZQlBObmxWdHpZb1p4UWtWcjQybkJ1RXBibWJwRGJ1UlJ3YmRFMERkcTM2eG85N25zU21SanNwSF9SUkxpaWdydFdITFRvYWhMeW10VG5mMFFCZ3BGMnl4XzZyVGtNN3lSZG9ENVZkZlQxcGRwVVBhTTA0alltaDJvZjk2VWRSWWdwS2psRVB1bGlaSUUtOGRpMGtGY2wyaFhVMHNSc3psaldZaEFqTFFZZURDYWd0MmxIaXVpY2UtSjRZUkE?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
-      "source": "Ottumwa Courier"
+      "topic": "games",
+      "title": "Game discs could endure like vinyl Take-Two CEO says - TweakTown",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXVHMGhobEZqMUJ3Z0xCaVByeHdKcDZzZHl2LVRUc21NRDR2TXprTURJdWdOLTRQbkY4U1JyX1JfbGJsbEFJR0JUdU53ZnNOdVJiTzFCSGI4a1AzTlNla25kd2dNQUtSZEIzUm9ORHprTGYwaWNtR0hmV1VEdldiSFNiRWR2Qi1zTURfLVBTekcwM1QzQVB2UDhBcUpYTlhUazRZ?oc=5",
+      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "source": "TweakTown"
     },
     {
       "topic": "agriculture",
@@ -162,23 +162,24 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-10T19:51:05.745734+00:00",
-      "status": "ok"
-    },
-    {
-      "topic": "clothing",
-      "checkedAt": "2026-12-10T19:51:06.203423+00:00",
-      "status": "ok"
-    },
-    {
-      "topic": "games",
-      "checkedAt": "2026-12-10T19:51:06.727896+00:00",
+      "checkedAt": "2026-12-11T10:20:11.483451+00:00",
       "status": "unavailable",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "topic": "clothing",
+      "checkedAt": "2026-12-11T10:20:12.002176+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "games",
+      "checkedAt": "2026-12-11T10:20:12.529172+00:00",
+      "status": "ok"
+    },
+    {
       "topic": "agriculture",
-      "checkedAt": "2026-12-10T19:51:07.014876+00:00",
+      "checkedAt": "2026-12-11T10:20:13.129497+00:00",
       "status": "ok"
     }
   ]
