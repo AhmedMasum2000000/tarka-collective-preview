@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T10:19:28.031739+00:00",
+  "checkedAt": "2026-12-12T04:16:05.634256+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-11T10:19:28.031751+00:00",
+      "checkedAt": "2026-12-12T04:16:05.634270+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-11T10:19:29.354464+00:00",
+      "checkedAt": "2026-12-12T04:16:06.956937+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-11T10:19:30.797700+00:00",
+      "checkedAt": "2026-12-12T04:16:08.299943+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-11T10:19:35.442918+00:00",
+      "checkedAt": "2026-12-12T04:16:10.922321+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-11T10:19:38.776984+00:00",
+      "checkedAt": "2026-12-12T04:16:13.993035+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-11T10:19:50.253935+00:00",
+      "checkedAt": "2026-12-12T04:16:14.108092+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,13 +81,48 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-11T10:20:00.760240+00:00",
+      "checkedAt": "2026-12-12T04:16:14.161354+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
     }
   ],
   "headlines": [
+    {
+      "topic": "clothing",
+      "title": "Clothing factories shut in Bangladesh as workers strike over pay - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13WjJDOU1rc2cxSGd2NkIwN1VxbUZJSXRSUFJmVzVzU3VmOVlheTRqd0JPb2tZYzZlTTcyT3Bhb2lmN1BvclI1V1JYYW02emFZTG9Xcno5cmc5S1U?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "BBC"
+    },
+    {
+      "topic": "clothing",
+      "title": "From Roadmap to Action: Advancing a Just Energy Transition for Bangladesh's Fashion Industry and Workers - Stand.earth",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG9JT2N6WTBfRFVnbEh2N2l6c0hqVUExWmVCR256bzdGWllBT3VsTEc3aTExcUdPTmNUamtuX2UtYTktQXltQ3JCWVVZNDBkbk95ZXJQUXlqNzdqYnVGbUg1VGwzX3ZObkd6QmVaRkItM3pBYWJFQU5meExxTGljUUtqWEdMNjdidnFyUU5LWHVCX2ZFVHlpOE4zWG0xY2Jwa1hzeHhiU3RXaTRnbEh1ZlI0YUdIUFd2R3dOT2VoeUY5ZVZSNFpiR1VMMWI?oc=5",
+      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "Stand.earth"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Business and Human Rights Centre"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh Crisis: Why Emerging Fashion Brands Are Turning to India for Stability - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZBSW5ROFlPY3NMT2FIakdJTlRVSUdtMXk4MVN3cDZqMUtWQW05Y19PZ01abzNrWC16UTBrTDJCbnFQYWlYOVVDVmctRHdfNkNwdzZSLWt1UEg2WF9SdFNiUHlKdjVNUHBhbXY1aWZEc0tkc2hUOVNTa2g0ZWZkUWRrRXRGcWRTSzJ3MWw3UjBEWWVzb0pUX05ybXZNT2J5dTZPM29lcjJLT3BIUDBTcXIwSQ?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "The National Law Review"
+    },
     {
       "topic": "games",
       "title": "A Guide to Portland Retro Gaming Expo - travelportland.com",
@@ -118,10 +153,10 @@
     },
     {
       "topic": "games",
-      "title": "Game discs could endure like vinyl Take-Two CEO says - TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXVHMGhobEZqMUJ3Z0xCaVByeHdKcDZzZHl2LVRUc21NRDR2TXprTURJdWdOLTRQbkY4U1JyX1JfbGJsbEFJR0JUdU53ZnNOdVJiTzFCSGI4a1AzTlNla25kd2dNQUtSZEIzUm9ORHprTGYwaWNtR0hmV1VEdldiSFNiRWR2Qi1zTURfLVBTekcwM1QzQVB2UDhBcUpYTlhUazRZ?oc=5",
-      "publishedAt": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "source": "TweakTown"
+      "title": "The most popular retro gaming handheld is still at its Black Friday price – but it won't be for long - T3",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFpGUnEwdHIyTi1nVlBwSXcxSE1WZ0ZOWjQzMXdEek82M2ROaWhYTzlnV3Fkanc2NjRXS3VjbUFkSFM0Z3pmS29Rdms5M3JtYm8tRGJXNURBVE9pV3Q5c1l0RThGc0NjYU5UZ2xzTmFJYll1eEtwZ3YxaVVGcDFKQ2wzdVh4YjlsWlI0b0hwN01FaklISktCd2dnNngtYzI4WnlOOWh0dThQXzFobk90MnB0alV5T2hmTWlUQmdvVzZWVE52YU0yWUxhUGx5dzgxVVVB?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "T3"
     },
     {
       "topic": "agriculture",
@@ -129,6 +164,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmI1QzRIXzh1WDhGQnd4a093NzNUcFVlbTFMQ2lTcGFydWZESW5MSkRFQllqbWVVMU51YnFNT1lwUWd4NlFqb2VIcWpJcVZJcS1uSHV3ZkFkYmlQVXlzQ1ExRm43Y0VLbXhXS1hsQ1ZpOVdvNENYeWMtNm1mdnJ6UWlKM3NiZzNYVGt5RkhKWHlVQ04xSFhDM2gyTGRIWHBRZWJBWEh6cVBRbnFC?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 17:25:47 GMT",
       "source": "The Daily Star"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "South China Morning Post"
     },
     {
       "topic": "agriculture",
@@ -150,36 +192,28 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblZUME5XZ0N0cU5jTGZzZ2tjNm1meGIzTTBsekR4cUYyMkJQUy12SXZUTVROQlVnXzFtOHJ0WWxUS3dNeEo3WDlua0ktdlNDS0dpWHZhQnpjeGxlRFc4c0FTTklRNjVYVmFtM1lyajB6cHdQSktYOFdqMjlCOW93Y0lzaFp2ZGgzQl9KeFpyUmdRalBZdDNOUkRKUll2V0N5ZlNsTTRGckhkTkRKaVlQVGtGLVVBSC1JTEtnMElnbTVxQWFJ?oc=5",
       "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
       "source": "New Age BD"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh celebrates 50 years of Technical Cooperation Programme of FAO and launches five new initiatives to accelerate agrifood systems transformation - Food and Agriculture Organization",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeVRmQVFFTW1EWERVbDU5cEZYRURwVExDU0ZSS1ZLVmtlYkVXZ1pPU1J6RjlsSlBHdjdHcG10cW9NTEpoM1NFSGxYTTdZTmhRUGlYbnpmUjVyU1JUTW9lcW1kWlcxR0ZxMUh1Uk04STRfbXZ6a3lTRUtURi1Qckc1amh3NG9IMWZ3TlNuU0x5VHNYblVhQjJkNWd6V1dYTDA0bVF0Tm0zZ29sRVdXUEM3eUNCOFdjWDFwd2tPRWhzWFcxdVhKN1VPbGtxRjVyN0tjRTBnUHB6Rk1Hdl92UTBaLUZxZHd2Ml82cUpsZjB0WkNJS0NXMEE2YU4tX2JEMlA2WWNXMWtxUTduNEc4S0Vid0R1Q0xWNkUyNGoyanBPbVcwUEUz?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 16:34:56 GMT",
-      "source": "Food and Agriculture Organization"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-11T10:20:11.483451+00:00",
+      "checkedAt": "2026-12-12T04:16:14.221735+00:00",
       "status": "unavailable",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-11T10:20:12.002176+00:00",
-      "status": "unavailable",
-      "error": "HTTP Error 429: Too Many Requests"
+      "checkedAt": "2026-12-12T04:16:14.778268+00:00",
+      "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-11T10:20:12.529172+00:00",
+      "checkedAt": "2026-12-12T04:16:15.363910+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-11T10:20:13.129497+00:00",
+      "checkedAt": "2026-12-12T04:16:15.910939+00:00",
       "status": "ok"
     }
   ]
