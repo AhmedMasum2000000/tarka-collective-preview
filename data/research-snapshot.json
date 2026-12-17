@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T18:30:35.345974+00:00",
+  "checkedAt": "2026-12-17T22:50:34.706107+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-17T18:30:35.345988+00:00",
+      "checkedAt": "2026-12-17T22:50:34.706125+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-17T18:30:36.685558+00:00",
+      "checkedAt": "2026-12-17T22:50:35.944388+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-17T18:30:38.291439+00:00",
+      "checkedAt": "2026-12-17T22:50:37.167078+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,9 +41,18 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-17T18:30:43.500836+00:00",
-      "status": "unavailable",
-      "error": "<urlopen error timed out>"
+      "checkedAt": "2026-12-17T22:50:42.591822+00:00",
+      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
+      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
+      "mentions": [
+        "Creator campaigns",
+        "Video production",
+        "Paid advertising",
+        "Brand strategy"
+      ],
+      "status": "ok",
+      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
+      "changed": false
     }
   ],
   "indicators": [
@@ -52,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-17T18:31:02.559537+00:00",
+      "checkedAt": "2026-12-17T22:50:45.829052+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -62,18 +71,20 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-17T18:31:02.790294+00:00",
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "checkedAt": "2026-12-17T22:50:45.958544+00:00",
+      "status": "ok",
+      "value": 175686899,
+      "year": "2025"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-17T18:31:20.833293+00:00",
-      "status": "unavailable",
-      "error": "The read operation timed out"
+      "checkedAt": "2026-12-17T22:50:46.061746+00:00",
+      "status": "ok",
+      "value": 8.7687628116114,
+      "year": "2025"
     }
   ],
   "headlines": [
@@ -83,6 +94,76 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1oNjdhM015QTAxZnJiSUgyaVUzLTJ4WVdQX1NHNEdYSXdTbHR0YVViQkZiY0tJN2x5ZkRTNXdYUENmeHI5VGNIeFotcDRFbjh4TkpDSjBOVDhDT0pKdmQ1YUg2YWhXZnJhVTRlWkVYS1lGQldOYk9nX0k4emoxNjNxRzY0bElr?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "GIS user"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh: Fashion brands accused of failing to protect workers from violent retailiation following unionisation attempt - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQlFBQ2FaOTZnSk1TdWNqYVpzcl9fT1QxbnhPajEwQ210cnZiaU5UbWZkQlR1NUJTOHhCc1J4ejlsOW5tSHZpZlIzWFFneE9JZTdnU1RhLVVDeU5uYkV1THAzNnZiZkp0bzdiT2VjMGRha3hDeGtxdWNWaEJFODE2dDJudHgza1ZhVy1zLVlQekx6YW5NaGp0Vm1tMmNiTDREMnNTNXZSa1ozTlNISG5BWXhBNjFkSkNCXzNRUkVqa0VLaFhTNG1fTWlwa2ktdDZodF9Bci1rX1ZOY2pXWFZDYW9OVGlTaktLNXlzc0Q2LVA5TE5ja0luZUtkdUwxUXFXLW1rY2tEZW9QXzlQYTdORW5Qb0dMVTVzZnc?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "Business and Human Rights Centre"
+    },
+    {
+      "topic": "clothing",
+      "title": "Fast fashion abandons Bangladesh following strikes and wage increases - LifeGate",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TM183YmNqWkQxTGx3VllIZWRvN1dhaGtqTVBkakQ0ZEJxUEdIam9RWjJLd3VkTXNnVV8xY1o0X05JaTdvV0FWZmZxN1YwVHlOSXJhNjNQRXl4NzI3emNueGVWS2ZnSm5B?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 06:30:02 GMT",
+      "source": "LifeGate"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "topic": "clothing",
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 23:09:15 GMT",
+      "source": "New Castle News"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh: deal struck for 36% rise in textile workers’ minimum wage - FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXFTV0dPX3pUMDllR1gxazY5M3VUVmllSlptd241bTJ4T2JYT2JtLVZYbnRJQTU3NzdSLWtuYzVDb2dVTF9iUVZ2UTB4cWs3cnM3d3dsY3Z6OXRnQW1mNkFDRTVWMWZzUy1UY2dpakZhWld6SnI0dVlRSjJiczgtODJmeWVNOGFXbkNlRkgxMUo0S3hVN2M4dnAtQnIwS3JPa3d1Qi1nWDk4STE3d182ZmFBWF8?oc=5",
+      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "FashionNetwork France"
+    },
+    {
+      "topic": "games",
+      "title": "1985 Run-and-Gun Retro Game is Playable on Modern Consoles This Week - VICE",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXZUQXdzdGJNZkVrWmdBUkVGOVZEbE5UVllBNlBYODVLRmRBTlRiQXI1aEd4amlTc0ZFX3dHc2d1T1hlS1RCSW5rRDhJcEZqWDJZTmFnOExOa1Q2WnUzMkJkcmRuMElVekRVaEFOVmN1aU5SSGtyeEJlcW9sTzhROUZjdGJFU08tN2ZGaXYyTG1NajQtS2MzUjZTT3hPNTQ1cVlz?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 14:58:46 GMT",
+      "source": "VICE"
+    },
+    {
+      "topic": "games",
+      "title": "Best Retro Gaming Black Friday Deals [Updated Daily] - Retro Dodo",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15eENwVlZJNWllZk9xWFpVUlZ2Sl96OWN5dGdWckNablFsWlkyZnVuenZtNFN1aENNSHEzSVIyckxncTBTeS1fb1BxMmdNdlQwQzYxUGtOZmMzaGdiTjZNLVFZbmdvbzlBeEtj?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "Retro Dodo"
+    },
+    {
+      "topic": "games",
+      "title": "A Guide to Portland Retro Gaming Expo - travelportland.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XUTRjUjdoTWxQLWVrME16TXhHLTg1SmMyaUMzSUF4bUYtTVVndTN0UGR4MW8zS2ViZkFmZ0xyZXp1YWtnSFFqOW9oX2xHYTRma0lqcG9kMk5HXzZob3ZJLTZYYVhDaE0?oc=5",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "travelportland.com"
+    },
+    {
+      "topic": "games",
+      "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "Adafruit"
+    },
+    {
+      "topic": "games",
+      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
+      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "source": "How-To Geek"
     },
     {
       "topic": "agriculture",
@@ -123,24 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-17T18:31:38.874321+00:00",
+      "checkedAt": "2026-12-17T22:50:46.199831+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-17T18:31:39.368942+00:00",
-      "status": "unavailable",
-      "error": "HTTP Error 429: Too Many Requests"
+      "checkedAt": "2026-12-17T22:50:46.745348+00:00",
+      "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-17T18:31:39.856963+00:00",
-      "status": "unavailable",
-      "error": "HTTP Error 429: Too Many Requests"
+      "checkedAt": "2026-12-17T22:50:47.240277+00:00",
+      "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-17T18:31:40.300143+00:00",
+      "checkedAt": "2026-12-17T22:50:47.703247+00:00",
       "status": "ok"
     }
   ]
