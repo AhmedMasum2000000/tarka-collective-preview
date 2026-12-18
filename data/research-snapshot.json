@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T22:50:34.706107+00:00",
+  "checkedAt": "2026-12-18T02:25:03.275545+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-17T22:50:34.706125+00:00",
+      "checkedAt": "2026-12-18T02:25:03.275567+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-17T22:50:35.944388+00:00",
+      "checkedAt": "2026-12-18T02:25:04.526797+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-17T22:50:37.167078+00:00",
+      "checkedAt": "2026-12-18T02:25:05.871625+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-17T22:50:42.591822+00:00",
+      "checkedAt": "2026-12-18T02:25:11.002542+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-17T22:50:45.829052+00:00",
+      "checkedAt": "2026-12-18T02:25:14.237094+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-17T22:50:45.958544+00:00",
+      "checkedAt": "2026-12-18T02:25:14.334996+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-17T22:50:46.061746+00:00",
+      "checkedAt": "2026-12-18T02:25:14.386953+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -111,13 +111,6 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Reuters"
-    },
-    {
-      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
       "publishedAt": "Thu, 10 Dec 2026 23:09:15 GMT",
@@ -125,10 +118,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh: deal struck for 36% rise in textile workers’ minimum wage - FashionNetwork France",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXFTV0dPX3pUMDllR1gxazY5M3VUVmllSlptd241bTJ4T2JYT2JtLVZYbnRJQTU3NzdSLWtuYzVDb2dVTF9iUVZ2UTB4cWs3cnM3d3dsY3Z6OXRnQW1mNkFDRTVWMWZzUy1UY2dpakZhWld6SnI0dVlRSjJiczgtODJmeWVNOGFXbkNlRkgxMUo0S3hVN2M4dnAtQnIwS3JPa3d1Qi1nWDk4STE3d182ZmFBWF8?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "FashionNetwork France"
+      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh Garment Worker Crackdown Draws International Criticism - The Business of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEhzVE8yRmZVU1YteHoxZk1sdXkzSFhKRzZTTXlKY3V0WHZjbFhwLXRpcC1URDZOYXV5QjRHN08yZ0lhU2wyMkdja19BbEx6QktmMG93WUN1MGZuN3VhVHBSOGJxcFhMQ2tJd1FJRWd2NnFyNFJjdlRoTU5UTk5QdUpfZ0tZbDM1RURHV05iNUZuY3EweEJlVmdoTzBhbTRfVGY4VVpkcHNLR2pKcUxTa205NzA?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "The Business of Fashion"
     },
     {
       "topic": "games",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-17T22:50:46.199831+00:00",
+      "checkedAt": "2026-12-18T02:25:14.454231+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-17T22:50:46.745348+00:00",
+      "checkedAt": "2026-12-18T02:25:14.968099+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-17T22:50:47.240277+00:00",
+      "checkedAt": "2026-12-18T02:25:15.433987+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-17T22:50:47.703247+00:00",
+      "checkedAt": "2026-12-18T02:25:15.857066+00:00",
       "status": "ok"
     }
   ]
