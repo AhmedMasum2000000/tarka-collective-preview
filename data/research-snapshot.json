@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T02:25:03.275545+00:00",
+  "checkedAt": "2026-12-18T09:43:16.281176+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-18T02:25:03.275567+00:00",
+      "checkedAt": "2026-12-18T09:43:16.281191+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-18T02:25:04.526797+00:00",
+      "checkedAt": "2026-12-18T09:43:17.439563+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-18T02:25:05.871625+00:00",
+      "checkedAt": "2026-12-18T09:43:18.761280+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-18T02:25:11.002542+00:00",
+      "checkedAt": "2026-12-18T09:43:23.679826+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,17 +61,16 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-18T02:25:14.237094+00:00",
-      "status": "ok",
-      "value": 53.42171316,
-      "year": "2024"
+      "checkedAt": "2026-12-18T09:43:26.825016+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "SP.POP.TOTL",
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-18T02:25:14.334996+00:00",
+      "checkedAt": "2026-12-18T09:43:45.042715+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +80,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-18T02:25:14.386953+00:00",
+      "checkedAt": "2026-12-18T09:43:45.161711+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -146,13 +145,6 @@
     },
     {
       "topic": "games",
-      "title": "A Guide to Portland Retro Gaming Expo - travelportland.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XUTRjUjdoTWxQLWVrME16TXhHLTg1SmMyaUMzSUF4bUYtTVVndTN0UGR4MW8zS2ViZkFmZ0xyZXp1YWtnSFFqOW9oX2xHYTRma0lqcG9kMk5HXzZob3ZJLTZYYVhDaE0?oc=5",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "travelportland.com"
-    },
-    {
-      "topic": "games",
       "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -166,6 +158,13 @@
       "source": "How-To Geek"
     },
     {
+      "topic": "games",
+      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "Polygon.com"
+    },
+    {
       "topic": "agriculture",
       "title": "Maldives and Bangladesh Signed a MoU on Cooperation in Agriculture, Fisheries and Livestock - Seafoodnews",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNHb252YjBXUGtma2JlcUxjbklOZ2NleTZBR1VzZkZMUXRTWDFBcjI2ZXdjWkdVVWRLWEVfMUtDLS10aGtkTndneU5WRlljdlpXcWsxeDlaS1RzNjdIUWFsaGRPd0Rpb2RLelZaVE04ZHRRN0t3XzFPR3UzWHQxbExhVXpTRUVMRGMxNDJmYWhUUi1Scmc4d2FXa3kzQXpEc1RLVzBuN281dVMzV2I3YjdaYTJfMENFZldUaVlXNmh3MHZua3BNS0Q4cFc?oc=5",
@@ -176,7 +175,7 @@
       "topic": "agriculture",
       "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkd6SklSSGRlWUhwU2ozUzV3RE5FdmxjNTBzY1dRODNIRy1qTy1BMV96ZnhkRFBZNzhaMXFKLXVNYjVockhnRzNscElNVjhNazJ3bWs4clVDQktjVVRHcVg3VXNDNjlFNXE3NFFqYldiU2pDWnRiYWZ1NVdXeUM1ZS15ZHJqSmh2cTJzWFBCc3dvT25sbmEzakhhTUVOTzcyamp0U01qeVkyWG45RFBqSlBfWFp1emQxMjM3SVRuaXNGdUw5UloxSWhn0gHPAUFVX3lxTE5RYXhKeVZpakZUckc3RzBpNUM5U2VkNW9qUnR0eGJLMG9fNTlERFk2MlpKdVc1OEFMUUVPaC16UHVhcFRSMnlLXzBMX01YT3h2alB1RGl6dFJjbjc5eDRNbkRyMkJ6cTFfWmhRaUhsWmZ6ekhpQlhpYXQxeEF4aHE3ZXhJb00wSXMwZUZlYUJTR0J0VzlDSGdvTHY0T0RIU0ZWYnBiamk4OEMwLWFuWnFHTXB0VEpRN1N0Z1pqSmlhUUdNaDdpM3g0bUpjajlJcw?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 09:31:47 GMT",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "Mongabay"
     },
     {
@@ -188,38 +187,38 @@
     },
     {
       "topic": "agriculture",
-      "title": "Experts urge stronger science-policy links to protect Bangladesh's fisheries from climate risks - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWNWLWJuMWZxS0JnenMwTENIblhDaGtDQlpEV0pkcGF3NFJhMXRJNURtdHp5TU5XXzNDOVA4cHBkcVF5ZTlxa1pzR1JiQ3QwcGRtbnNHSHF3REFpQlJBQVhZdlFEWnFYbWNzaUNBNzRyamJsSl93RHpqSHJoNk52QUZNWjBfdHVjOTVwSU1YZ0tYVlQ0SUFCdmlESUtXSFBpdUhrU2gzVHkxbFlfY0tzNzQ4SjNESVBSWjRPR253?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 14:05:00 GMT",
-      "source": "The Business Standard"
-    },
-    {
-      "topic": "agriculture",
       "title": "Reshaping Bangladesh’s agriculture - New Age BD",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WU3M5YTl6eW04WUNia2w3SURzNV93dGdudlpQR01sYlRCNTQ1OC1FTDBvWUUwSFpqNnNoQ3Z5NGNkc05ISU9NT2VYc0dtbHlHMGxtTG5kZW5hbElWQkNmdHdFXzBEelc1NHlrZkd3SjNHNnRzYkRPUmJ3?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 07:17:24 GMT",
       "source": "New Age BD"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Asia News Network"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-18T02:25:14.454231+00:00",
+      "checkedAt": "2026-12-18T09:43:45.316723+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-18T02:25:14.968099+00:00",
+      "checkedAt": "2026-12-18T09:43:45.764224+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-18T02:25:15.433987+00:00",
+      "checkedAt": "2026-12-18T09:43:46.201936+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-18T02:25:15.857066+00:00",
+      "checkedAt": "2026-12-18T09:43:46.602916+00:00",
       "status": "ok"
     }
   ]
