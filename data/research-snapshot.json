@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T21:10:46.986696+00:00",
+  "checkedAt": "2026-12-19T00:34:50.723425+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-18T21:10:46.986711+00:00",
+      "checkedAt": "2026-12-19T00:34:50.723437+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-18T21:10:48.337872+00:00",
+      "checkedAt": "2026-12-19T00:34:52.000142+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-18T21:10:49.663342+00:00",
+      "checkedAt": "2026-12-19T00:34:53.170877+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-18T21:10:54.535218+00:00",
+      "checkedAt": "2026-12-19T00:34:56.470119+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-18T21:10:57.419680+00:00",
+      "checkedAt": "2026-12-19T00:34:59.819951+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-18T21:10:57.512549+00:00",
+      "checkedAt": "2026-12-19T00:35:00.078865+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-18T21:10:57.566658+00:00",
+      "checkedAt": "2026-12-19T00:35:01.930811+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -89,11 +89,11 @@
   ],
   "headlines": [
     {
-      "topic": "creator",
-      "title": "How to Build a Digital Marketing Career in Bangladesh: SEO Skills Employers Want - GIS user",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1oNjdhM015QTAxZnJiSUgyaVUzLTJ4WVdQX1NHNEdYSXdTbHR0YVViQkZiY0tJN2x5ZkRTNXdYUENmeHI5VGNIeFotcDRFbjh4TkpDSjBOVDhDT0pKdmQ1YUg2YWhXZnJhVTRlWkVYS1lGQldOYk9nX0k4emoxNjNxRzY0bElr?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "GIS user"
+      "topic": "clothing",
+      "title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5",
+      "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
     },
     {
       "topic": "clothing",
@@ -118,13 +118,6 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Reuters"
-    },
-    {
-      "topic": "clothing",
       "title": "Bangladesh Garment Worker Crackdown Draws International Criticism - The Business of Fashion",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEhzVE8yRmZVU1YteHoxZk1sdXkzSFhKRzZTTXlKY3V0WHZjbFhwLXRpcC1URDZOYXV5QjRHN08yZ0lhU2wyMkdja19BbEx6QktmMG93WUN1MGZuN3VhVHBSOGJxcFhMQ2tJd1FJRWd2NnFyNFJjdlRoTU5UTk5QdUpfZ0tZbDM1RURHV05iNUZuY3EweEJlVmdoTzBhbTRfVGY4VVpkcHNLR2pKcUxTa205NzA?oc=5",
       "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
@@ -146,6 +139,13 @@
     },
     {
       "topic": "games",
+      "title": "Extended Cyber Monday deal: This $84.97 retro gaming console is made for game night - Popular Science",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWFma0VNTHluaWJUNTlsS1BtUFQwUmtIMW1lU212Z3pRRG9iMFM1YjZMZ2oyMUVyNFJHYmF5R1lZc3cyUnc5NFcwcVYwUVN5cF9PTUN2cFAzZ1NXN0JXcTVkNjNzX0J3clZZODFLVXFiblZpYW1zM1pUVXpJR1JISmtxandCN09lNVYzY2xxcU8xanhrVG9iNVZDSEt2VkVzY0NxVnNKRVZRN1E3eURGVkZoZ18xb2o3QWdNMUxBRUtpVGVESVJtWnF0VXU?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "Popular Science"
+    },
+    {
+      "topic": "games",
       "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -157,13 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
       "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
       "source": "How-To Geek"
-    },
-    {
-      "topic": "games",
-      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "Polygon.com"
     },
     {
       "topic": "agriculture",
@@ -204,22 +197,23 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-18T21:10:57.616216+00:00",
-      "status": "ok"
+      "checkedAt": "2026-12-19T00:35:04.830878+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-18T21:10:58.164815+00:00",
+      "checkedAt": "2026-12-19T00:35:05.230123+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-18T21:10:58.850885+00:00",
+      "checkedAt": "2026-12-19T00:35:05.740185+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-18T21:10:59.295343+00:00",
+      "checkedAt": "2026-12-19T00:35:06.189106+00:00",
       "status": "ok"
     }
   ]
