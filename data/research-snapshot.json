@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T06:19:54.119700+00:00",
+  "checkedAt": "2026-12-19T13:17:21.294363+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-19T06:19:54.119721+00:00",
+      "checkedAt": "2026-12-19T13:17:21.294379+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-19T06:19:55.340905+00:00",
+      "checkedAt": "2026-12-19T13:17:22.540843+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-19T06:19:56.679946+00:00",
+      "checkedAt": "2026-12-19T13:17:23.777115+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-19T06:20:01.790862+00:00",
+      "checkedAt": "2026-12-19T13:17:28.777050+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-19T06:20:05.136327+00:00",
+      "checkedAt": "2026-12-19T13:17:32.150358+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-19T06:20:05.280775+00:00",
+      "checkedAt": "2026-12-19T13:17:32.240581+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-19T06:20:05.396217+00:00",
+      "checkedAt": "2026-12-19T13:17:32.357707+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -160,10 +160,10 @@
     },
     {
       "topic": "games",
-      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking - How-To Geek",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmFmNTNFTEdmWUo1SUNDWHlpVlEyNFlpdTQ2RlhiajAwMkM0M296THczQnQybXhldGhkTk9wZEZyWGZWclRreFdKQ0RfcHRBeW9KMkNaYlpZNlY2QndLQ1dyYTRtazFTZG5RZ01kNEwyTkRPd3hkT010aWg3dTNSOG42WnRkNWNuVkhqbGltQ01kSnpWelhtZGtVTjRybFBD?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "source": "How-To Geek"
+      "title": "Cakehoarder Games store brings retro gaming joy (Video) - Modesto Bee",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQ0FFQUF0UjVLbGdxeVFiRHp5X2NvTlBLcmwyOTNMVHhWRUd2NDFIMk5vZUNsVUdLLWcycnp1RVpUSFFyU3JkemlZN3hWZDdiNmpBRmdscXY2c29zUG44?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 06:42:28 GMT",
+      "source": "Modesto Bee"
     },
     {
       "topic": "agriculture",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-19T06:20:05.519738+00:00",
+      "checkedAt": "2026-12-19T13:17:32.478819+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-19T06:20:05.935243+00:00",
+      "checkedAt": "2026-12-19T13:17:32.906047+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-19T06:20:06.393318+00:00",
+      "checkedAt": "2026-12-19T13:17:33.372163+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-19T06:20:06.818836+00:00",
+      "checkedAt": "2026-12-19T13:17:33.783561+00:00",
       "status": "ok"
     }
   ]
