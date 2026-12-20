@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T18:29:23.135437+00:00",
+  "checkedAt": "2026-12-20T22:28:19.966576+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-20T18:29:23.135449+00:00",
+      "checkedAt": "2026-12-20T22:28:19.966598+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-20T18:29:24.331843+00:00",
+      "checkedAt": "2026-12-20T22:28:21.186404+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-20T18:29:25.638565+00:00",
+      "checkedAt": "2026-12-20T22:28:22.635662+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,9 +41,18 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-20T18:29:30.462819+00:00",
-      "status": "unavailable",
-      "error": "<urlopen error timed out>"
+      "checkedAt": "2026-12-20T22:28:27.350858+00:00",
+      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
+      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
+      "mentions": [
+        "Creator campaigns",
+        "Video production",
+        "Paid advertising",
+        "Brand strategy"
+      ],
+      "status": "ok",
+      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
+      "changed": false
     }
   ],
   "indicators": [
@@ -52,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-20T18:29:49.518501+00:00",
+      "checkedAt": "2026-12-20T22:28:30.263919+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -62,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-20T18:29:49.625502+00:00",
+      "checkedAt": "2026-12-20T22:28:30.453209+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -72,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-20T18:29:49.674089+00:00",
+      "checkedAt": "2026-12-20T22:28:30.540726+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -195,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-20T18:29:49.711976+00:00",
+      "checkedAt": "2026-12-20T22:28:30.607535+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-20T18:29:50.242189+00:00",
+      "checkedAt": "2026-12-20T22:28:31.125079+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-20T18:29:50.761428+00:00",
+      "checkedAt": "2026-12-20T22:28:31.577222+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-20T18:29:51.165291+00:00",
+      "checkedAt": "2026-12-20T22:28:32.086324+00:00",
       "status": "ok"
     }
   ]
