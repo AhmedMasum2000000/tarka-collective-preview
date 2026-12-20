@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T06:27:22.390173+00:00",
+  "checkedAt": "2026-12-20T13:26:16.541280+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-20T06:27:22.390188+00:00",
+      "checkedAt": "2026-12-20T13:26:16.541295+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-20T06:27:23.564427+00:00",
+      "checkedAt": "2026-12-20T13:26:17.896268+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-20T06:27:24.893760+00:00",
+      "checkedAt": "2026-12-20T13:26:19.235435+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,18 +41,9 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-20T06:27:29.599210+00:00",
-      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
-      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
-      "mentions": [
-        "Creator campaigns",
-        "Video production",
-        "Paid advertising",
-        "Brand strategy"
-      ],
-      "status": "ok",
-      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
-      "changed": false
+      "checkedAt": "2026-12-20T13:26:24.118027+00:00",
+      "status": "unavailable",
+      "error": "<urlopen error timed out>"
     }
   ],
   "indicators": [
@@ -61,7 +52,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-20T06:27:32.676283+00:00",
+      "checkedAt": "2026-12-20T13:26:43.154654+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +62,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-20T06:27:32.826838+00:00",
+      "checkedAt": "2026-12-20T13:26:43.290552+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +72,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-20T06:27:32.865842+00:00",
+      "checkedAt": "2026-12-20T13:26:43.427100+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -134,7 +125,7 @@
       "topic": "games",
       "title": "1985 Run-and-Gun Retro Game is Playable on Modern Consoles This Week - VICE",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXZUQXdzdGJNZkVrWmdBUkVGOVZEbE5UVllBNlBYODVLRmRBTlRiQXI1aEd4amlTc0ZFX3dHc2d1T1hlS1RCSW5rRDhJcEZqWDJZTmFnOExOa1Q2WnUzMkJkcmRuMElVekRVaEFOVmN1aU5SSGtyeEJlcW9sTzhROUZjdGJFU08tN2ZGaXYyTG1NajQtS2MzUjZTT3hPNTQ1cVlz?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 14:58:46 GMT",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "VICE"
     },
     {
@@ -204,22 +195,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-20T06:27:32.898577+00:00",
+      "checkedAt": "2026-12-20T13:26:43.570130+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-20T06:27:33.369084+00:00",
+      "checkedAt": "2026-12-20T13:26:44.033356+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-20T06:27:33.860473+00:00",
+      "checkedAt": "2026-12-20T13:26:44.496322+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-20T06:27:34.286721+00:00",
+      "checkedAt": "2026-12-20T13:26:44.899513+00:00",
       "status": "ok"
     }
   ]
