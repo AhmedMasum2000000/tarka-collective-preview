@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T13:26:16.541280+00:00",
+  "checkedAt": "2026-12-20T18:29:23.135437+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-20T13:26:16.541295+00:00",
+      "checkedAt": "2026-12-20T18:29:23.135449+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-20T13:26:17.896268+00:00",
+      "checkedAt": "2026-12-20T18:29:24.331843+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-20T13:26:19.235435+00:00",
+      "checkedAt": "2026-12-20T18:29:25.638565+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-20T13:26:24.118027+00:00",
+      "checkedAt": "2026-12-20T18:29:30.462819+00:00",
       "status": "unavailable",
       "error": "<urlopen error timed out>"
     }
@@ -52,7 +52,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-20T13:26:43.154654+00:00",
+      "checkedAt": "2026-12-20T18:29:49.518501+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -62,7 +62,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-20T13:26:43.290552+00:00",
+      "checkedAt": "2026-12-20T18:29:49.625502+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -72,7 +72,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-20T13:26:43.427100+00:00",
+      "checkedAt": "2026-12-20T18:29:49.674089+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -195,22 +195,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-20T13:26:43.570130+00:00",
+      "checkedAt": "2026-12-20T18:29:49.711976+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-20T13:26:44.033356+00:00",
+      "checkedAt": "2026-12-20T18:29:50.242189+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-20T13:26:44.496322+00:00",
+      "checkedAt": "2026-12-20T18:29:50.761428+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-20T13:26:44.899513+00:00",
+      "checkedAt": "2026-12-20T18:29:51.165291+00:00",
       "status": "ok"
     }
   ]
