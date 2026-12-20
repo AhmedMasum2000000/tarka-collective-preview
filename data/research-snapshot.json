@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T01:03:52.147683+00:00",
+  "checkedAt": "2026-12-20T06:27:22.390173+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-20T01:03:52.147694+00:00",
+      "checkedAt": "2026-12-20T06:27:22.390188+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-20T01:03:53.375679+00:00",
+      "checkedAt": "2026-12-20T06:27:23.564427+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-20T01:03:54.697650+00:00",
+      "checkedAt": "2026-12-20T06:27:24.893760+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-20T01:03:59.622360+00:00",
+      "checkedAt": "2026-12-20T06:27:29.599210+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-20T01:04:02.560120+00:00",
+      "checkedAt": "2026-12-20T06:27:32.676283+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-20T01:04:07.115235+00:00",
+      "checkedAt": "2026-12-20T06:27:32.826838+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-20T01:04:09.248948+00:00",
+      "checkedAt": "2026-12-20T06:27:32.865842+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -118,10 +118,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOc296bFpjWmNJZDhwZTE1eW9kVGxLb0EtRlpsQ1d6Mmlmck9JaktwZmJfRWd3U0tZUXRVQ1BHSEpMZTliSmVnLVUyXzVwb29ZSV95UUxaMXN0QzBDc0I0M3BxNjRsbDdKYWNxaGwwOTJfVkpmTXlrV0JwUjVibWhWOU83cUFBbnFKcVoxVUI5ZG0yc0xvSGVkM09yb3pjdk55MHljMG5GWUdJZGYwLW10LUpGVDExZUZWdUxIdFc2dW1MZzBtMnM4MGZGbkhKN1NreFlTM0tlNnVRTjVSc25lRDlwazRZclpDMkxHcGo1N3ZqT3djVnVBUVhYaDlpMEZuTWhN?oc=5",
-      "publishedAt": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "source": "Idaho State Journal"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTRKTkdocnFsZ05lMUtQb0hhMFBaR285X3J6MTYxNnI2bnZORzc5bHNTTW1SSlhMUS1ERzJreHoweGlnSnhzdlV0MDBVNG1kdUJoOUhHT2JrLVg2X1lkaFN2T0NPZGhEQ2FNUG93YmRTVTdRejJzdTB4R2pNS2VhMk9jRWdFUGY1UXF1Rmxfc3dfYjlGVGxpd0liUDFpX1VTMkJrUGhKYTBrSGNDQjBIbDkxaVVJSnJGdE9GRGE4TnRJalhBeHNtZnA4a0tUU0FMd3JZTVpTdE5sQVhyem41djBpY2YxS0QwVERLNGVxWUVuRDZxbUFZeVVrVGFsa25Za19kSGRJV2UtNHQxUWs3bm5obng?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
+      "source": "Bozeman Daily Chronicle"
     },
     {
       "topic": "clothing",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-20T01:04:11.646457+00:00",
+      "checkedAt": "2026-12-20T06:27:32.898577+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-20T01:04:12.185551+00:00",
+      "checkedAt": "2026-12-20T06:27:33.369084+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-20T01:04:12.703341+00:00",
+      "checkedAt": "2026-12-20T06:27:33.860473+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-20T01:04:13.199744+00:00",
+      "checkedAt": "2026-12-20T06:27:34.286721+00:00",
       "status": "ok"
     }
   ]
