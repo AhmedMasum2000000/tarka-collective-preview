@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T22:13:31.852212+00:00",
+  "checkedAt": "2026-12-20T01:03:52.147683+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-19T22:13:31.852226+00:00",
+      "checkedAt": "2026-12-20T01:03:52.147694+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-19T22:13:33.220368+00:00",
+      "checkedAt": "2026-12-20T01:03:53.375679+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-19T22:13:34.407584+00:00",
+      "checkedAt": "2026-12-20T01:03:54.697650+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-19T22:13:39.320932+00:00",
+      "checkedAt": "2026-12-20T01:03:59.622360+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-19T22:13:42.664163+00:00",
+      "checkedAt": "2026-12-20T01:04:02.560120+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-19T22:13:42.779127+00:00",
+      "checkedAt": "2026-12-20T01:04:07.115235+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-19T22:13:42.915264+00:00",
+      "checkedAt": "2026-12-20T01:04:09.248948+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -118,17 +118,17 @@
     },
     {
       "topic": "clothing",
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOc296bFpjWmNJZDhwZTE1eW9kVGxLb0EtRlpsQ1d6Mmlmck9JaktwZmJfRWd3U0tZUXRVQ1BHSEpMZTliSmVnLVUyXzVwb29ZSV95UUxaMXN0QzBDc0I0M3BxNjRsbDdKYWNxaGwwOTJfVkpmTXlrV0JwUjVibWhWOU83cUFBbnFKcVoxVUI5ZG0yc0xvSGVkM09yb3pjdk55MHljMG5GWUdJZGYwLW10LUpGVDExZUZWdUxIdFc2dW1MZzBtMnM4MGZGbkhKN1NreFlTM0tlNnVRTjVSc25lRDlwazRZclpDMkxHcGo1N3ZqT3djVnVBUVhYaDlpMEZuTWhN?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "source": "Idaho State Journal"
+    },
+    {
+      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
       "publishedAt": "Thu, 10 Dec 2026 23:09:15 GMT",
       "source": "New Castle News"
-    },
-    {
-      "topic": "clothing",
-      "title": "Bangladesh Garment Worker Crackdown Draws International Criticism - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEhzVE8yRmZVU1YteHoxZk1sdXkzSFhKRzZTTXlKY3V0WHZjbFhwLXRpcC1URDZOYXV5QjRHN08yZ0lhU2wyMkdja19BbEx6QktmMG93WUN1MGZuN3VhVHBSOGJxcFhMQ2tJd1FJRWd2NnFyNFJjdlRoTU5UTk5QdUpfZ0tZbDM1RURHV05iNUZuY3EweEJlVmdoTzBhbTRfVGY4VVpkcHNLR2pKcUxTa205NzA?oc=5",
-      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "The Business of Fashion"
     },
     {
       "topic": "games",
@@ -164,29 +164,63 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
       "source": "Adafruit"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Maldives and Bangladesh Signed a MoU on Cooperation in Agriculture, Fisheries and Livestock - Seafoodnews",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNHb252YjBXUGtma2JlcUxjbklOZ2NleTZBR1VzZkZMUXRTWDFBcjI2ZXdjWkdVVWRLWEVfMUtDLS10aGtkTndneU5WRlljdlpXcWsxeDlaS1RzNjdIUWFsaGRPd0Rpb2RLelZaVE04ZHRRN0t3XzFPR3UzWHQxbExhVXpTRUVMRGMxNDJmYWhUUi1Scmc4d2FXa3kzQXpEc1RLVzBuN281dVMzV2I3YjdaYTJfMENFZldUaVlXNmh3MHZua3BNS0Q4cFc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 14:12:29 GMT",
+      "source": "Seafoodnews"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkd6SklSSGRlWUhwU2ozUzV3RE5FdmxjNTBzY1dRODNIRy1qTy1BMV96ZnhkRFBZNzhaMXFKLXVNYjVockhnRzNscElNVjhNazJ3bWs4clVDQktjVVRHcVg3VXNDNjlFNXE3NFFqYldiU2pDWnRiYWZ1NVdXeUM1ZS15ZHJqSmh2cTJzWFBCc3dvT25sbmEzakhhTUVOTzcyamp0U01qeVkyWG45RFBqSlBfWFp1emQxMjM3SVRuaXNGdUw5UloxSWhn0gHPAUFVX3lxTE5RYXhKeVZpakZUckc3RzBpNUM5U2VkNW9qUnR0eGJLMG9fNTlERFk2MlpKdVc1OEFMUUVPaC16UHVhcFRSMnlLXzBMX01YT3h2alB1RGl6dFJjbjc5eDRNbkRyMkJ6cTFfWmhRaUhsWmZ6ekhpQlhpYXQxeEF4aHE3ZXhJb00wSXMwZUZlYUJTR0J0VzlDSGdvTHY0T0RIU0ZWYnBiamk4OEMwLWFuWnFHTXB0VEpRN1N0Z1pqSmlhUUdNaDdpM3g0bUpjajlJcw?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "Mongabay"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "source": "South China Morning Post"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Experts urge stronger science-policy links to protect Bangladesh's fisheries from climate risks - The Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWNWLWJuMWZxS0JnenMwTENIblhDaGtDQlpEV0pkcGF3NFJhMXRJNURtdHp5TU5XXzNDOVA4cHBkcVF5ZTlxa1pzR1JiQ3QwcGRtbnNHSHF3REFpQlJBQVhZdlFEWnFYbWNzaUNBNzRyamJsSl93RHpqSHJoNk52QUZNWjBfdHVjOTVwSU1YZ0tYVlQ0SUFCdmlESUtXSFBpdUhrU2gzVHkxbFlfY0tzNzQ4SjNESVBSWjRPR253?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 19:02:14 GMT",
+      "source": "The Business Standard"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Reshaping Bangladesh’s agriculture - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WU3M5YTl6eW04WUNia2w3SURzNV93dGdudlpQR01sYlRCNTQ1OC1FTDBvWUUwSFpqNnNoQ3Z5NGNkc05ISU9NT2VYc0dtbHlHMGxtTG5kZW5hbElWQkNmdHdFXzBEelc1NHlrZkd3SjNHNnRzYkRPUmJ3?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 07:17:24 GMT",
+      "source": "New Age BD"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-19T22:13:43.029525+00:00",
+      "checkedAt": "2026-12-20T01:04:11.646457+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-19T22:13:43.513966+00:00",
+      "checkedAt": "2026-12-20T01:04:12.185551+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-19T22:13:44.056512+00:00",
+      "checkedAt": "2026-12-20T01:04:12.703341+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-19T22:13:44.509087+00:00",
-      "status": "unavailable",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "checkedAt": "2026-12-20T01:04:13.199744+00:00",
+      "status": "ok"
     }
   ]
 }
