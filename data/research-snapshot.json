@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T02:13:28.472851+00:00",
+  "checkedAt": "2026-12-21T09:04:26.353316+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-21T02:13:28.472868+00:00",
+      "checkedAt": "2026-12-21T09:04:26.353332+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-21T02:13:29.896129+00:00",
+      "checkedAt": "2026-12-21T09:04:27.587204+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-21T02:13:31.466242+00:00",
+      "checkedAt": "2026-12-21T09:04:28.836761+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-21T02:13:37.443333+00:00",
+      "checkedAt": "2026-12-21T09:04:33.821053+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-21T02:13:40.782178+00:00",
+      "checkedAt": "2026-12-21T09:04:36.842607+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-21T02:13:40.844616+00:00",
+      "checkedAt": "2026-12-21T09:04:37.085346+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-21T02:13:40.896282+00:00",
+      "checkedAt": "2026-12-21T09:04:37.204103+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -190,36 +190,36 @@
       "topic": "agriculture",
       "title": "Experts urge stronger science-policy links to protect Bangladesh's fisheries from climate risks - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWNWLWJuMWZxS0JnenMwTENIblhDaGtDQlpEV0pkcGF3NFJhMXRJNURtdHp5TU5XXzNDOVA4cHBkcVF5ZTlxa1pzR1JiQ3QwcGRtbnNHSHF3REFpQlJBQVhZdlFEWnFYbWNzaUNBNzRyamJsSl93RHpqSHJoNk52QUZNWjBfdHVjOTVwSU1YZ0tYVlQ0SUFCdmlESUtXSFBpdUhrU2gzVHkxbFlfY0tzNzQ4SjNESVBSWjRPR253?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 19:02:14 GMT",
+      "publishedAt": "Mon, 14 Dec 2026 14:31:37 GMT",
       "source": "The Business Standard"
     },
     {
       "topic": "agriculture",
-      "title": "Solar power can transform Bangladesh's agriculture - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdklQQjAtbGc1ZmZERlU1Q1BvLWFHWUtvbGRneFZ4Vm9QMXJZalp4SkFYa1E0MnFmMzE5WVowckducjFZX3JuRDlqSWxzRkpPc0E4WHFsNHpfd0YtSzg0Z3liNi0wNUFJQW5kU3JmQ1FxY1czdmlXUndhYWNpSTNvaTBlbFZRTlE0UGxrakxNLTdtUEFxempB?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "The Financial Express"
+      "title": "Reshaping Bangladesh’s agriculture - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WU3M5YTl6eW04WUNia2w3SURzNV93dGdudlpQR01sYlRCNTQ1OC1FTDBvWUUwSFpqNnNoQ3Z5NGNkc05ISU9NT2VYc0dtbHlHMGxtTG5kZW5hbElWQkNmdHdFXzBEelc1NHlrZkd3SjNHNnRzYkRPUmJ3?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 07:17:24 GMT",
+      "source": "New Age BD"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-21T02:13:40.945509+00:00",
+      "checkedAt": "2026-12-21T09:04:37.444655+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-21T02:13:41.455259+00:00",
+      "checkedAt": "2026-12-21T09:04:37.920836+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-21T02:13:41.945972+00:00",
+      "checkedAt": "2026-12-21T09:04:38.458946+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-21T02:13:42.522641+00:00",
+      "checkedAt": "2026-12-21T09:04:38.952290+00:00",
       "status": "ok"
     }
   ]
