@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T19:04:23.335253+00:00",
+  "checkedAt": "2026-12-22T01:30:00.491246+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-21T19:04:23.335271+00:00",
+      "checkedAt": "2026-12-22T01:30:00.491260+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-21T19:04:24.870810+00:00",
+      "checkedAt": "2026-12-22T01:30:01.737693+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-21T19:04:26.547565+00:00",
+      "checkedAt": "2026-12-22T01:30:02.974466+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-21T19:04:31.667710+00:00",
+      "checkedAt": "2026-12-22T01:30:07.984664+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-21T19:04:34.887849+00:00",
+      "checkedAt": "2026-12-22T01:30:11.268811+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-21T19:04:35.074724+00:00",
+      "checkedAt": "2026-12-22T01:30:11.515203+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-21T19:04:35.225063+00:00",
+      "checkedAt": "2026-12-22T01:30:11.671168+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -118,10 +118,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaTRKTkdocnFsZ05lMUtQb0hhMFBaR285X3J6MTYxNnI2bnZORzc5bHNTTW1SSlhMUS1ERzJreHoweGlnSnhzdlV0MDBVNG1kdUJoOUhHT2JrLVg2X1lkaFN2T0NPZGhEQ2FNUG93YmRTVTdRejJzdTB4R2pNS2VhMk9jRWdFUGY1UXF1Rmxfc3dfYjlGVGxpd0liUDFpX1VTMkJrUGhKYTBrSGNDQjBIbDkxaVVJSnJGdE9GRGE4TnRJalhBeHNtZnA4a0tUU0FMd3JZTVpTdE5sQVhyem41djBpY2YxS0QwVERLNGVxWUVuRDZxbUFZeVVrVGFsa25Za19kSGRJV2UtNHQxUWs3bm5obng?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 02:00:06 GMT",
-      "source": "Bozeman Daily Chronicle"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOc296bFpjWmNJZDhwZTE1eW9kVGxLb0EtRlpsQ1d6Mmlmck9JaktwZmJfRWd3U0tZUXRVQ1BHSEpMZTliSmVnLVUyXzVwb29ZSV95UUxaMXN0QzBDc0I0M3BxNjRsbDdKYWNxaGwwOTJfVkpmTXlrV0JwUjVibWhWOU83cUFBbnFKcVoxVUI5ZG0yc0xvSGVkM09yb3pjdk55MHljMG5GWUdJZGYwLW10LUpGVDExZUZWdUxIdFc2dW1MZzBtMnM4MGZGbkhKN1NreFlTM0tlNnVRTjVSc25lRDlwazRZclpDMkxHcGo1N3ZqT3djVnVBUVhYaDlpMEZuTWhN?oc=5",
+      "publishedAt": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "source": "Idaho State Journal"
     },
     {
       "topic": "clothing",
@@ -132,17 +132,24 @@
     },
     {
       "topic": "games",
-      "title": "1985 Run-and-Gun Retro Game is Playable on Modern Consoles This Week - VICE",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXZUQXdzdGJNZkVrWmdBUkVGOVZEbE5UVllBNlBYODVLRmRBTlRiQXI1aEd4amlTc0ZFX3dHc2d1T1hlS1RCSW5rRDhJcEZqWDJZTmFnOExOa1Q2WnUzMkJkcmRuMElVekRVaEFOVmN1aU5SSGtyeEJlcW9sTzhROUZjdGJFU08tN2ZGaXYyTG1NajQtS2MzUjZTT3hPNTQ1cVlz?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "VICE"
-    },
-    {
-      "topic": "games",
       "title": "Best Retro Gaming Black Friday Deals [Updated Daily] - Retro Dodo",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15eENwVlZJNWllZk9xWFpVUlZ2Sl96OWN5dGdWckNablFsWlkyZnVuenZtNFN1aENNSHEzSVIyckxncTBTeS1fb1BxMmdNdlQwQzYxUGtOZmMzaGdiTjZNLVFZbmdvbzlBeEtj?oc=5",
       "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
       "source": "Retro Dodo"
+    },
+    {
+      "topic": "games",
+      "title": "Retro Gaming Consoles: Last-Minute Gifts for Nostalgic Gamers (Who Are Already Sick of GTA VI) - VICE",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wMDBaYXhpMl82a25lNXdFcjN2b055aFNEOHBWbFpyblc0TFNTNF9uclZrWF80azhpN0xNcnlyRVlwTVFkTHh2WWN0d293dVlKWjdsdDdQYzB5VDR4V3NWUnNPZ05uZ1FDc3pDbTVnQk16WDc3NGNr?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 21:16:43 GMT",
+      "source": "VICE"
+    },
+    {
+      "topic": "games",
+      "title": "PlayStation Will Stick to Its Plans to Abandon Physical Games, and the Start Date for the PS5’s All-Digital Era Has Reportedly Been Set - LevelUp",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTBwM2hpVnJFUWZteEpYNnVqcGJhN3FUa0RpT2FzbkhFUG05Ul9SVERDcTVSbmJ6WUsySWtrbkl3R01iSDdsVGNRNVlrNzlZNTl1dHBtNndwTTdVRU45ZXdjaUFFekJ0cWsxWTdtNDZLYTRWaUNZT1ZfV3F6cDg2T3FWQzJZV2RxdzI1LVR0NWp0YmJZNEM0QWRoWlVIR1IwS2JWU2tiMTdVMHlWYTJvNExHcFFKNS15UVE2cU9ydVhIbkhJMG9MRVE3ZWp2c2FEclFMMkNrd0RQRUV6OTNZYU5vd05FM01MdkRsMkxTYUtTTzEyZ0hOMnVn?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "LevelUp"
     },
     {
       "topic": "games",
@@ -157,13 +164,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 14:28:15 GMT",
       "source": "KGUN 9"
-    },
-    {
-      "topic": "games",
-      "title": "SuperStation One: an FPGA retro gaming console - Adafruit",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZJemFhNWJmMkIxaVVYSjlMQmZmVGo0dkZZd2owWXRIUGNxNklsdWJManBrV1BIcjR2a1dTX3hlYmV2MGxYNllmRVI3a2dNWlVTWjJYTU53T19Fd0pWalNuQ05Sa1BScS1ZeFFzdXA5aDFJeFFTZHBPVWpNNHRqSjNDMEo4YUpaSURn?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Adafruit"
     },
     {
       "topic": "agriculture",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-21T19:04:35.356815+00:00",
+      "checkedAt": "2026-12-22T01:30:11.979133+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-21T19:04:35.910675+00:00",
+      "checkedAt": "2026-12-22T01:30:12.445269+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-21T19:04:36.595979+00:00",
+      "checkedAt": "2026-12-22T01:30:12.949761+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-21T19:04:37.223193+00:00",
+      "checkedAt": "2026-12-22T01:30:13.409872+00:00",
       "status": "ok"
     }
   ]
