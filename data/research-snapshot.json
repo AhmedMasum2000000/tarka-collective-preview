@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T17:25:15.738374+00:00",
+  "checkedAt": "2026-12-23T23:04:23.446132+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-23T17:25:15.738391+00:00",
+      "checkedAt": "2026-12-23T23:04:23.446153+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-23T17:25:17.112428+00:00",
+      "checkedAt": "2026-12-23T23:04:25.062106+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-23T17:25:18.544773+00:00",
+      "checkedAt": "2026-12-23T23:04:26.382863+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,18 +41,9 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-23T17:25:23.791108+00:00",
-      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
-      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
-      "mentions": [
-        "Creator campaigns",
-        "Video production",
-        "Paid advertising",
-        "Brand strategy"
-      ],
-      "status": "ok",
-      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
-      "changed": false
+      "checkedAt": "2026-12-23T23:04:29.222343+00:00",
+      "status": "unavailable",
+      "error": "<urlopen error timed out>"
     }
   ],
   "indicators": [
@@ -61,17 +52,16 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-23T17:25:26.958279+00:00",
-      "status": "ok",
-      "value": 53.42171316,
-      "year": "2024"
+      "checkedAt": "2026-12-23T23:04:48.268688+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "SP.POP.TOTL",
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-23T17:25:27.253873+00:00",
+      "checkedAt": "2026-12-23T23:05:06.312353+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,10 +71,9 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-23T17:25:27.342791+00:00",
-      "status": "ok",
-      "value": 8.7687628116114,
-      "year": "2025"
+      "checkedAt": "2026-12-23T23:05:06.951730+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     }
   ],
   "headlines": [
@@ -195,31 +184,31 @@
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh looks forward to boost trade with Gambia in agriculture - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3N5UFhqWUxqbkVyV1VkMVVrcmJ0eEtaZjRQRmVyb3Y2RmpHbTZJaFNZcTNuWEE3Q0VMSkcyMlRWazhtcVFNWTFEZmpXSjViRXQxbTdpSFh2WjRiTmNEcVJJNWdZczR6SDlYNDJtLVZLbFI1TmRPREw0dzNBYzlpVVBB?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 16:27:00 GMT",
-      "source": "New Age BD"
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Asia News Network"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-23T17:25:27.432338+00:00",
+      "checkedAt": "2026-12-23T23:05:24.982511+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-23T17:25:28.124650+00:00",
+      "checkedAt": "2026-12-23T23:05:25.509780+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-23T17:25:28.680417+00:00",
+      "checkedAt": "2026-12-23T23:05:26.031596+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-23T17:25:29.326851+00:00",
+      "checkedAt": "2026-12-23T23:05:26.501854+00:00",
       "status": "ok"
     }
   ]
