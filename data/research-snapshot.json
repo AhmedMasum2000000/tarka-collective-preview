@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T02:27:55.127069+00:00",
+  "checkedAt": "2026-12-23T10:13:42.347246+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-23T02:27:55.127084+00:00",
+      "checkedAt": "2026-12-23T10:13:42.347267+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-23T02:27:56.417022+00:00",
+      "checkedAt": "2026-12-23T10:13:43.606674+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-23T02:27:57.636106+00:00",
+      "checkedAt": "2026-12-23T10:13:44.941309+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,9 +41,18 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-23T02:28:02.452963+00:00",
-      "status": "unavailable",
-      "error": "<urlopen error timed out>"
+      "checkedAt": "2026-12-23T10:13:48.306167+00:00",
+      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
+      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
+      "mentions": [
+        "Creator campaigns",
+        "Video production",
+        "Paid advertising",
+        "Brand strategy"
+      ],
+      "status": "ok",
+      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
+      "changed": false
     }
   ],
   "indicators": [
@@ -52,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-23T02:28:21.507098+00:00",
+      "checkedAt": "2026-12-23T10:13:51.405709+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -62,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-23T02:28:21.626647+00:00",
+      "checkedAt": "2026-12-23T10:13:51.608572+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -72,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-23T02:28:21.782048+00:00",
+      "checkedAt": "2026-12-23T10:13:51.751435+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -172,16 +181,9 @@
     },
     {
       "topic": "agriculture",
-      "title": "Japan looks to Bangladesh, Nepal for farm workers as Southeast Asian arrivals slow - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjdOU1ZVdEJrb19VaTBnejB0d0dTdDZNUnlOY2hPTnlNWVBjTHQ3ZjYtajdjdzNUdnRfakxxZ1M1bjNpVmNDeUFpeGEtQ3ViQmU4N2ZadVdEZVlBZlhBZjVtOU10M3I5cFZmRlRvZUkxdXJ4SC1mb2kxcVZFSWIwbkNhWGlTdWZKY3VZYmNKa3c5aGtFYzM5bTZkYzNwZFJiSEJlc0NCZjEwcDhxdENKbmF0dTBQU0IydHpkYUR4UGRUTkFuOG8w0gHHAUFVX3lxTE5GajNwQ0JMSnZ6VS1DT2ZNc2htOWx5M1U5T0l0TmRmQktIV2huMDN0NzhpbDFNUEdzdXk1b0czVUVhRnZISTNUMzhvWm9KV0QzOFhwMU9rWXpVdGo3QWRwMVlNMXo1d0I1M3B0MFVJR0dDdnZKaFBGRUZ1cVdQZU5pbkU5Yi1LS0NlREdwek5NeWJOSXJHZ1hva1JwQ3RIbXZCbmZXSUlFalAtcnhoUDdHSjBqU01tTjlkNmh3SHo2SHVkTU1pTE0?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source": "South China Morning Post"
-    },
-    {
-      "topic": "agriculture",
       "title": "Experts urge stronger science-policy links to protect Bangladesh's fisheries from climate risks - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWNWLWJuMWZxS0JnenMwTENIblhDaGtDQlpEV0pkcGF3NFJhMXRJNURtdHp5TU5XXzNDOVA4cHBkcVF5ZTlxa1pzR1JiQ3QwcGRtbnNHSHF3REFpQlJBQVhZdlFEWnFYbWNzaUNBNzRyamJsSl93RHpqSHJoNk52QUZNWjBfdHVjOTVwSU1YZ0tYVlQ0SUFCdmlESUtXSFBpdUhrU2gzVHkxbFlfY0tzNzQ4SjNESVBSWjRPR253?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 14:31:37 GMT",
+      "publishedAt": "Wed, 23 Dec 2026 07:24:28 GMT",
       "source": "The Business Standard"
     },
     {
@@ -190,27 +192,34 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdklQQjAtbGc1ZmZERlU1Q1BvLWFHWUtvbGRneFZ4Vm9QMXJZalp4SkFYa1E0MnFmMzE5WVowckducjFZX3JuRDlqSWxzRkpPc0E4WHFsNHpfd0YtSzg0Z3liNi0wNUFJQW5kU3JmQ1FxY1czdmlXUndhYWNpSTNvaTBlbFZRTlE0UGxrakxNLTdtUEFxempB?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
       "source": "The Financial Express"
+    },
+    {
+      "topic": "agriculture",
+      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Asia News Network"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-23T02:28:22.083154+00:00",
+      "checkedAt": "2026-12-23T10:13:51.841963+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-23T02:28:22.584783+00:00",
+      "checkedAt": "2026-12-23T10:13:52.428317+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-23T02:28:23.071763+00:00",
+      "checkedAt": "2026-12-23T10:13:53.051041+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-23T02:28:23.548452+00:00",
+      "checkedAt": "2026-12-23T10:13:53.697895+00:00",
       "status": "ok"
     }
   ]
