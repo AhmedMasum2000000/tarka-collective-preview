@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T10:13:42.347246+00:00",
+  "checkedAt": "2026-12-23T17:25:15.738374+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-23T10:13:42.347267+00:00",
+      "checkedAt": "2026-12-23T17:25:15.738391+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-23T10:13:43.606674+00:00",
+      "checkedAt": "2026-12-23T17:25:17.112428+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-23T10:13:44.941309+00:00",
+      "checkedAt": "2026-12-23T17:25:18.544773+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +41,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-23T10:13:48.306167+00:00",
+      "checkedAt": "2026-12-23T17:25:23.791108+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +61,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-23T10:13:51.405709+00:00",
+      "checkedAt": "2026-12-23T17:25:26.958279+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +71,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-23T10:13:51.608572+00:00",
+      "checkedAt": "2026-12-23T17:25:27.253873+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +81,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-23T10:13:51.751435+00:00",
+      "checkedAt": "2026-12-23T17:25:27.342791+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -127,7 +127,7 @@
       "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 23:09:15 GMT",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
       "source": "New Castle News"
     },
     {
@@ -183,7 +183,7 @@
       "topic": "agriculture",
       "title": "Experts urge stronger science-policy links to protect Bangladesh's fisheries from climate risks - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWNWLWJuMWZxS0JnenMwTENIblhDaGtDQlpEV0pkcGF3NFJhMXRJNURtdHp5TU5XXzNDOVA4cHBkcVF5ZTlxa1pzR1JiQ3QwcGRtbnNHSHF3REFpQlJBQVhZdlFEWnFYbWNzaUNBNzRyamJsSl93RHpqSHJoNk52QUZNWjBfdHVjOTVwSU1YZ0tYVlQ0SUFCdmlESUtXSFBpdUhrU2gzVHkxbFlfY0tzNzQ4SjNESVBSWjRPR253?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 07:24:28 GMT",
+      "publishedAt": "Mon, 14 Dec 2026 14:31:37 GMT",
       "source": "The Business Standard"
     },
     {
@@ -195,31 +195,31 @@
     },
     {
       "topic": "agriculture",
-      "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "source": "Asia News Network"
+      "title": "Bangladesh looks forward to boost trade with Gambia in agriculture - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3N5UFhqWUxqbkVyV1VkMVVrcmJ0eEtaZjRQRmVyb3Y2RmpHbTZJaFNZcTNuWEE3Q0VMSkcyMlRWazhtcVFNWTFEZmpXSjViRXQxbTdpSFh2WjRiTmNEcVJJNWdZczR6SDlYNDJtLVZLbFI1TmRPREw0dzNBYzlpVVBB?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 16:27:00 GMT",
+      "source": "New Age BD"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-23T10:13:51.841963+00:00",
+      "checkedAt": "2026-12-23T17:25:27.432338+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-23T10:13:52.428317+00:00",
+      "checkedAt": "2026-12-23T17:25:28.124650+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-23T10:13:53.051041+00:00",
+      "checkedAt": "2026-12-23T17:25:28.680417+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-23T10:13:53.697895+00:00",
+      "checkedAt": "2026-12-23T17:25:29.326851+00:00",
       "status": "ok"
     }
   ]
