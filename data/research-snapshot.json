@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T22:02:57.606406+00:00",
+  "checkedAt": "2026-12-23T02:27:55.127069+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-22T22:02:57.606422+00:00",
+      "checkedAt": "2026-12-23T02:27:55.127084+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,14 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-22T22:02:58.910411+00:00",
+      "checkedAt": "2026-12-23T02:27:56.417022+00:00",
       "status": "unavailable",
       "error": "HTTP Error 402: Payment Required"
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-22T22:03:00.278292+00:00",
+      "checkedAt": "2026-12-23T02:27:57.636106+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,18 +41,9 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-22T22:03:05.468054+00:00",
-      "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
-      "description": "Digital Marketing Agency in Dhaka, Bangladesh",
-      "mentions": [
-        "Creator campaigns",
-        "Video production",
-        "Paid advertising",
-        "Brand strategy"
-      ],
-      "status": "ok",
-      "hash": "a90a43f715b041aa3cde58a54e40ebb04eb8c48ea944247f57f7ecd670299c44",
-      "changed": false
+      "checkedAt": "2026-12-23T02:28:02.452963+00:00",
+      "status": "unavailable",
+      "error": "<urlopen error timed out>"
     }
   ],
   "indicators": [
@@ -61,7 +52,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-22T22:03:08.795747+00:00",
+      "checkedAt": "2026-12-23T02:28:21.507098+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,7 +62,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-22T22:03:09.003496+00:00",
+      "checkedAt": "2026-12-23T02:28:21.626647+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -81,7 +72,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-22T22:03:09.133702+00:00",
+      "checkedAt": "2026-12-23T02:28:21.782048+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -162,7 +153,7 @@
       "topic": "games",
       "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 14:28:15 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "KGUN 9"
     },
     {
@@ -204,22 +195,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-22T22:03:09.296690+00:00",
+      "checkedAt": "2026-12-23T02:28:22.083154+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-22T22:03:09.879985+00:00",
+      "checkedAt": "2026-12-23T02:28:22.584783+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-22T22:03:10.440432+00:00",
+      "checkedAt": "2026-12-23T02:28:23.071763+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-22T22:03:11.058227+00:00",
+      "checkedAt": "2026-12-23T02:28:23.548452+00:00",
       "status": "ok"
     }
   ]
