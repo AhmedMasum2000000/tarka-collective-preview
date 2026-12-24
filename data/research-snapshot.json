@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T18:49:53.453199+00:00",
+  "checkedAt": "2026-12-24T23:30:16.875506+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-24T18:49:53.453219+00:00",
+      "checkedAt": "2026-12-24T23:30:16.875526+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,14 +19,21 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-24T18:49:54.627264+00:00",
-      "status": "unavailable",
-      "error": "HTTP Error 402: Payment Required"
+      "checkedAt": "2026-12-24T23:30:18.054465+00:00",
+      "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
+      "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
+      "mentions": [
+        "Creator campaigns",
+        "UGC"
+      ],
+      "status": "ok",
+      "hash": "27c2e024af48cf215968da21b8562fc6007e6cc175ce299f4c4870dfa288bc19",
+      "changed": false
     },
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-24T18:49:55.848018+00:00",
+      "checkedAt": "2026-12-24T23:30:19.502973+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -41,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-24T18:50:00.408205+00:00",
+      "checkedAt": "2026-12-24T23:30:24.117541+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -61,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-24T18:50:03.328291+00:00",
+      "checkedAt": "2026-12-24T23:30:26.996614+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -71,20 +78,18 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-24T18:50:03.486310+00:00",
-      "status": "ok",
-      "value": 175686899,
-      "year": "2025"
+      "checkedAt": "2026-12-24T23:30:33.391185+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-24T18:50:03.534530+00:00",
-      "status": "ok",
-      "value": 8.7687628116114,
-      "year": "2025"
+      "checkedAt": "2026-12-24T23:30:51.415549+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     }
   ],
   "headlines": [
@@ -118,17 +123,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "New Castle News"
-    },
-    {
-      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Idaho State Journal",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOc296bFpjWmNJZDhwZTE1eW9kVGxLb0EtRlpsQ1d6Mmlmck9JaktwZmJfRWd3U0tZUXRVQ1BHSEpMZTliSmVnLVUyXzVwb29ZSV95UUxaMXN0QzBDc0I0M3BxNjRsbDdKYWNxaGwwOTJfVkpmTXlrV0JwUjVibWhWOU83cUFBbnFKcVoxVUI5ZG0yc0xvSGVkM09yb3pjdk55MHljMG5GWUdJZGYwLW10LUpGVDExZUZWdUxIdFc2dW1MZzBtMnM4MGZGbkhKN1NreFlTM0tlNnVRTjVSc25lRDlwazRZclpDMkxHcGo1N3ZqT3djVnVBUVhYaDlpMEZuTWhN?oc=5",
       "publishedAt": "Sun, 06 Dec 2026 08:00:00 GMT",
       "source": "Idaho State Journal"
+    },
+    {
+      "topic": "clothing",
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "source": "New Castle News"
     },
     {
       "topic": "games",
@@ -146,17 +151,17 @@
     },
     {
       "topic": "games",
-      "title": "Extended Cyber Monday deal: This $84.97 retro gaming console is made for game night - Popular Science",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWFma0VNTHluaWJUNTlsS1BtUFQwUmtIMW1lU212Z3pRRG9iMFM1YjZMZ2oyMUVyNFJHYmF5R1lZc3cyUnc5NFcwcVYwUVN5cF9PTUN2cFAzZ1NXN0JXcTVkNjNzX0J3clZZODFLVXFiblZpYW1zM1pUVXpJR1JISmtxandCN09lNVYzY2xxcU8xanhrVG9iNVZDSEt2VkVzY0NxVnNKRVZRN1E3eURGVkZoZ18xb2o3QWdNMUxBRUtpVGVESVJtWnF0VXU?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "Popular Science"
-    },
-    {
-      "topic": "games",
       "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "KGUN 9"
+    },
+    {
+      "topic": "games",
+      "title": "Modder gets Doom running on a 2014 Android touchscreen light switch — ‘surprisingly fun project’ turns discontinued Wink Relay into a wall-mounted retro game machine",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQ0czQmRTWTNVdVlQQnFoZWxCSjkyWHNleGlUR3d2SnJ2ZXhwcTlUUW5OaWlaMVdScEp2T2w1WDAwVDlWUW1TODhXT1RNdFRUeC04ZlFDNjVneGVFWVhXWmY3ZlVVd2FvYjNiWDh4V19hSklLbzBmUTM3WV9vZ0RmSmxTWk1NakJVUmpLZWtFYlhmcGh6ZXpvWm9GYjVQdzFjN09OMzlvSkNVenRjTUV4U0xCd3d3Zl9BMDNvSDI0M0VOakNLNjhnQmlFeUtBRDZJNUhybDdwZzZQLWk2cVVkaFV3dEhBUUxOVE9za0tjSjVDZHRZT3ZtWUhnU3Y3Rzh3bnYySExFZmZ3OHBJcFBmNkVXamtndkNIZGVzWlIzQlMxQnI3T3MtQ0I4VEY0UFJFYXhyRE9sQnhEVzhOSUQtTGpmNzBHaUZUZkNFUHVWTTQ5YTRZT2c?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 12:05:48 GMT",
+      "source": "Tom's Hardware"
     },
     {
       "topic": "games",
@@ -181,13 +186,6 @@
     },
     {
       "topic": "agriculture",
-      "title": "Bangladesh looks forward to boost trade with Gambia in agriculture - New Age BD",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3N5UFhqWUxqbkVyV1VkMVVrcmJ0eEtaZjRQRmVyb3Y2RmpHbTZJaFNZcTNuWEE3Q0VMSkcyMlRWazhtcVFNWTFEZmpXSjViRXQxbTdpSFh2WjRiTmNEcVJJNWdZczR6SDlYNDJtLVZLbFI1TmRPREw0dzNBYzlpVVBB?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 16:27:00 GMT",
-      "source": "New Age BD"
-    },
-    {
-      "topic": "agriculture",
       "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh - Asia News Network",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFIwZUwtZEtPVm1TSV9uYmVBcUxiU1E1aVdPUXV2UTFZMDNHMERReTJmVHFTZ2pRb2lwMVdxaU5OQk11dkZmSHB1c1UxWndBbTRxNl9xeUJOLTdleFZOR19Sd1hPMWp2Yk5OSTlGQ2ZoNjdLWmY4SUhfVEJsQlpsY2RsQXZzRmxQdVdTdk9qaHJoUVk3eUZVVUtkcWRPc0M4ZnhrMDZYX21wLTg?oc=5",
       "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
@@ -199,27 +197,34 @@
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeVRmQVFFTW1EWERVbDU5cEZYRURwVExDU0ZSS1ZLVmtlYkVXZ1pPU1J6RjlsSlBHdjdHcG10cW9NTEpoM1NFSGxYTTdZTmhRUGlYbnpmUjVyU1JUTW9lcW1kWlcxR0ZxMUh1Uk04STRfbXZ6a3lTRUtURi1Qckc1amh3NG9IMWZ3TlNuU0x5VHNYblVhQjJkNWd6V1dYTDA0bVF0Tm0zZ29sRVdXUEM3eUNCOFdjWDFwd2tPRWhzWFcxdVhKN1VPbGtxRjVyN0tjRTBnUHB6Rk1Hdl92UTBaLUZxZHd2Ml82cUpsZjB0WkNJS0NXMEE2YU4tX2JEMlA2WWNXMWtxUTduNEc4S0Vid0R1Q0xWNkUyNGoyanBPbVcwUEUz?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 16:34:56 GMT",
       "source": "Food and Agriculture Organization"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Bangladesh rolls out coordinated farm aid to boost rural economy | Agriculture News - Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMldhczl3QnQ4SFhzbmJSMXdMb1RsU0V5SDVBdW5UZHBYLTB6czZLTElPc1ZDYkxtQlVGbVdUQ1ZuT1lXSHRLWml6RUdVUldwbFUyVE5iY1RUb0E?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "Bangladesh Sangbad Sangstha (BSS)"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-24T18:50:03.585837+00:00",
+      "checkedAt": "2026-12-24T23:31:09.446300+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-24T18:50:04.131222+00:00",
+      "checkedAt": "2026-12-24T23:31:09.911555+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-24T18:50:04.597944+00:00",
+      "checkedAt": "2026-12-24T23:31:10.364900+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-24T18:50:05.072587+00:00",
+      "checkedAt": "2026-12-24T23:31:10.849919+00:00",
       "status": "ok"
     }
   ]
