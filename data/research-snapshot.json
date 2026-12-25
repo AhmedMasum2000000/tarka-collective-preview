@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T13:57:17.759833+00:00",
+  "checkedAt": "2026-12-25T19:53:59.656911+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-25T13:57:17.759852+00:00",
+      "checkedAt": "2026-12-25T19:53:59.656924+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-25T13:57:19.002215+00:00",
+      "checkedAt": "2026-12-25T19:54:00.890926+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-25T13:57:20.318712+00:00",
+      "checkedAt": "2026-12-25T19:54:02.384001+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-25T13:57:25.698424+00:00",
+      "checkedAt": "2026-12-25T19:54:07.556423+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-25T13:57:29.013559+00:00",
+      "checkedAt": "2026-12-25T19:54:11.009063+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-25T13:57:36.284425+00:00",
+      "checkedAt": "2026-12-25T19:54:11.105754+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,20 +88,13 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-25T13:57:36.465056+00:00",
+      "checkedAt": "2026-12-25T19:54:11.229951+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
     }
   ],
   "headlines": [
-    {
-      "topic": "creator",
-      "title": "How to Build a Digital Marketing Career in Bangladesh: SEO Skills Employers Want - GIS user",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1oNjdhM015QTAxZnJiSUgyaVUzLTJ4WVdQX1NHNEdYSXdTbHR0YVViQkZiY0tJN2x5ZkRTNXdYUENmeHI5VGNIeFotcDRFbjh4TkpDSjBOVDhDT0pKdmQ1YUg2YWhXZnJhVTRlWkVYS1lGQldOYk9nX0k4emoxNjNxRzY0bElr?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "GIS user"
-    },
     {
       "topic": "clothing",
       "title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
@@ -160,17 +153,17 @@
     },
     {
       "topic": "games",
-      "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming - 80 Level",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkZDaVN1V3hVakoxc2IwZXhmcG10QXBlSHNGXzY2c3hOcUxYZjlpQXZDQkVTNm5nU3hVbUpTUndrbk1veE5QTENpLU9SalZIZS1fdlZRWDBkWVpfdmEzQjRPU3BCTTRTeEhRNVhJbVBlSlV6R01OdmZXNGJDUzdLSGhUdS13d1lwaExmSEc2ZjFzbjlvZ0QtN3FB?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 19:22:10 GMT",
-      "source": "80 Level"
-    },
-    {
-      "topic": "games",
       "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
       "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
       "source": "Polygon.com"
+    },
+    {
+      "topic": "games",
+      "title": "PlayStation Will Stick to Its Plans to Abandon Physical Games, and the Start Date for the PS5’s All-Digital Era Has Reportedly Been Set - LevelUp",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTBwM2hpVnJFUWZteEpYNnVqcGJhN3FUa0RpT2FzbkhFUG05Ul9SVERDcTVSbmJ6WUsySWtrbkl3R01iSDdsVGNRNVlrNzlZNTl1dHBtNndwTTdVRU45ZXdjaUFFekJ0cWsxWTdtNDZLYTRWaUNZT1ZfV3F6cDg2T3FWQzJZV2RxdzI1LVR0NWp0YmJZNEM0QWRoWlVIR1IwS2JWU2tiMTdVMHlWYTJvNExHcFFKNS15UVE2cU9ydVhIbkhJMG9MRVE3ZWp2c2FEclFMMkNrd0RQRUV6OTNZYU5vd05FM01MdkRsMkxTYUtTTzEyZ0hOMnVn?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "LevelUp"
     },
     {
       "topic": "agriculture",
@@ -211,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-25T13:57:36.613145+00:00",
+      "checkedAt": "2026-12-25T19:54:11.326211+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-25T13:57:37.115284+00:00",
+      "checkedAt": "2026-12-25T19:54:11.897926+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-25T13:57:37.544143+00:00",
+      "checkedAt": "2026-12-25T19:54:12.468804+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-25T13:57:38.015076+00:00",
+      "checkedAt": "2026-12-25T19:54:12.976281+00:00",
       "status": "ok"
     }
   ]
