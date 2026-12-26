@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T18:11:58.487033+00:00",
+  "checkedAt": "2026-12-26T21:56:15.495868+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-26T18:11:58.487046+00:00",
+      "checkedAt": "2026-12-26T21:56:15.495881+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-26T18:11:59.726837+00:00",
+      "checkedAt": "2026-12-26T21:56:16.779493+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-26T18:12:01.081157+00:00",
+      "checkedAt": "2026-12-26T21:56:18.126779+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-26T18:12:05.916488+00:00",
+      "checkedAt": "2026-12-26T21:56:21.265837+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,17 +68,16 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-26T18:12:09.103060+00:00",
-      "status": "ok",
-      "value": 53.42171316,
-      "year": "2024"
+      "checkedAt": "2026-12-26T21:56:24.596833+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "SP.POP.TOTL",
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-26T18:12:09.266302+00:00",
+      "checkedAt": "2026-12-26T21:56:42.632181+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +87,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-26T18:12:09.328954+00:00",
+      "checkedAt": "2026-12-26T21:56:42.808713+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -153,17 +152,17 @@
     },
     {
       "topic": "games",
+      "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming - 80 Level",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkZDaVN1V3hVakoxc2IwZXhmcG10QXBlSHNGXzY2c3hOcUxYZjlpQXZDQkVTNm5nU3hVbUpTUndrbk1veE5QTENpLU9SalZIZS1fdlZRWDBkWVpfdmEzQjRPU3BCTTRTeEhRNVhJbVBlSlV6R01OdmZXNGJDUzdLSGhUdS13d1lwaExmSEc2ZjFzbjlvZ0QtN3FB?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 19:22:10 GMT",
+      "source": "80 Level"
+    },
+    {
+      "topic": "games",
       "title": "Modder gets Doom running on a 2014 Android touchscreen light switch — ‘surprisingly fun project’ turns discontinued Wink Relay into a wall-mounted retro game machine",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQ0czQmRTWTNVdVlQQnFoZWxCSjkyWHNleGlUR3d2SnJ2ZXhwcTlUUW5OaWlaMVdScEp2T2w1WDAwVDlWUW1TODhXT1RNdFRUeC04ZlFDNjVneGVFWVhXWmY3ZlVVd2FvYjNiWDh4V19hSklLbzBmUTM3WV9vZ0RmSmxTWk1NakJVUmpLZWtFYlhmcGh6ZXpvWm9GYjVQdzFjN09OMzlvSkNVenRjTUV4U0xCd3d3Zl9BMDNvSDI0M0VOakNLNjhnQmlFeUtBRDZJNUhybDdwZzZQLWk2cVVkaFV3dEhBUUxOVE9za0tjSjVDZHRZT3ZtWUhnU3Y3Rzh3bnYySExFZmZ3OHBJcFBmNkVXamtndkNIZGVzWlIzQlMxQnI3T3MtQ0I4VEY0UFJFYXhyRE9sQnhEVzhOSUQtTGpmNzBHaUZUZkNFUHVWTTQ5YTRZT2c?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
       "source": "Tom's Hardware"
-    },
-    {
-      "topic": "games",
-      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "Polygon.com"
     },
     {
       "topic": "agriculture",
@@ -204,22 +203,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-26T18:12:09.382553+00:00",
+      "checkedAt": "2026-12-26T21:56:43.128169+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-26T18:12:09.984206+00:00",
+      "checkedAt": "2026-12-26T21:56:43.589587+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-26T18:12:10.581552+00:00",
+      "checkedAt": "2026-12-26T21:56:44.031317+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-26T18:12:11.227990+00:00",
+      "checkedAt": "2026-12-26T21:56:44.498076+00:00",
       "status": "ok"
     }
   ]
