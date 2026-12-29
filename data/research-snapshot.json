@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T03:00:19.803104+00:00",
+  "checkedAt": "2026-12-29T11:10:06.965485+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-29T03:00:19.803131+00:00",
+      "checkedAt": "2026-12-29T11:10:06.965505+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-29T03:00:21.001228+00:00",
+      "checkedAt": "2026-12-29T11:10:08.183439+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-29T03:00:22.317083+00:00",
+      "checkedAt": "2026-12-29T11:10:09.623762+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-29T03:00:23.702012+00:00",
+      "checkedAt": "2026-12-29T11:10:11.074125+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-29T03:00:26.890269+00:00",
+      "checkedAt": "2026-12-29T11:10:14.361748+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-29T03:00:27.154712+00:00",
+      "checkedAt": "2026-12-29T11:10:14.796644+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +88,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-29T03:00:27.250843+00:00",
+      "checkedAt": "2026-12-29T11:10:15.092592+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -139,13 +139,6 @@
     },
     {
       "topic": "games",
-      "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "KGUN 9"
-    },
-    {
-      "topic": "games",
       "title": "The Best Retro Gaming Cyber Monday Deals [Our Favourite Picks] - Retro Dodo",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ04zWlB3cWt4U0xCeWFxNEg0ZktSYWVmeXYyMHhSb1M0aXI0cTZOV2R2NENDd3JhazBkeVd5c3JNcHVhTU9XczFUNWtSZEU4ZXRkczNPeFVRY2JfV3lqNlZOc0JhWUVJejJNSHdUdERVVzdDYmdZUGYwTThIUEtTZVY0aVJTQzBWT0g4?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
@@ -153,17 +146,24 @@
     },
     {
       "topic": "games",
+      "title": "PlayStation Will Stick to Its Plans to Abandon Physical Games, and the Start Date for the PS5’s All-Digital Era Has Reportedly Been Set - LevelUp",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTBwM2hpVnJFUWZteEpYNnVqcGJhN3FUa0RpT2FzbkhFUG05Ul9SVERDcTVSbmJ6WUsySWtrbkl3R01iSDdsVGNRNVlrNzlZNTl1dHBtNndwTTdVRU45ZXdjaUFFekJ0cWsxWTdtNDZLYTRWaUNZT1ZfV3F6cDg2T3FWQzJZV2RxdzI1LVR0NWp0YmJZNEM0QWRoWlVIR1IwS2JWU2tiMTdVMHlWYTJvNExHcFFKNS15UVE2cU9ydVhIbkhJMG9MRVE3ZWp2c2FEclFMMkNrd0RQRUV6OTNZYU5vd05FM01MdkRsMkxTYUtTTzEyZ0hOMnVn?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "LevelUp"
+    },
+    {
+      "topic": "games",
+      "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "source": "KGUN 9"
+    },
+    {
+      "topic": "games",
       "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming - 80 Level",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkZDaVN1V3hVakoxc2IwZXhmcG10QXBlSHNGXzY2c3hOcUxYZjlpQXZDQkVTNm5nU3hVbUpTUndrbk1veE5QTENpLU9SalZIZS1fdlZRWDBkWVpfdmEzQjRPU3BCTTRTeEhRNVhJbVBlSlV6R01OdmZXNGJDUzdLSGhUdS13d1lwaExmSEc2ZjFzbjlvZ0QtN3FB?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 19:22:10 GMT",
       "source": "80 Level"
-    },
-    {
-      "topic": "games",
-      "title": "Modder gets Doom running on a 2014 Android touchscreen light switch — ‘surprisingly fun project’ turns discontinued Wink Relay into a wall-mounted retro game machine",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQ0czQmRTWTNVdVlQQnFoZWxCSjkyWHNleGlUR3d2SnJ2ZXhwcTlUUW5OaWlaMVdScEp2T2w1WDAwVDlWUW1TODhXT1RNdFRUeC04ZlFDNjVneGVFWVhXWmY3ZlVVd2FvYjNiWDh4V19hSklLbzBmUTM3WV9vZ0RmSmxTWk1NakJVUmpLZWtFYlhmcGh6ZXpvWm9GYjVQdzFjN09OMzlvSkNVenRjTUV4U0xCd3d3Zl9BMDNvSDI0M0VOakNLNjhnQmlFeUtBRDZJNUhybDdwZzZQLWk2cVVkaFV3dEhBUUxOVE9za0tjSjVDZHRZT3ZtWUhnU3Y3Rzh3bnYySExFZmZ3OHBJcFBmNkVXamtndkNIZGVzWlIzQlMxQnI3T3MtQ0I4VEY0UFJFYXhyRE9sQnhEVzhOSUQtTGpmNzBHaUZUZkNFUHVWTTQ5YTRZT2c?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "source": "Tom's Hardware"
     },
     {
       "topic": "agriculture",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-29T03:00:27.346830+00:00",
+      "checkedAt": "2026-12-29T11:10:15.262474+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-29T03:00:27.845995+00:00",
+      "checkedAt": "2026-12-29T11:10:15.662121+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-29T03:00:28.325839+00:00",
+      "checkedAt": "2026-12-29T11:10:16.090153+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-29T03:00:28.810143+00:00",
+      "checkedAt": "2026-12-29T11:10:16.504356+00:00",
       "status": "ok"
     }
   ]
