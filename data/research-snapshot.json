@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T20:05:34.672679+00:00",
+  "checkedAt": "2026-12-29T03:00:19.803104+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-28T20:05:34.672696+00:00",
+      "checkedAt": "2026-12-29T03:00:19.803131+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-28T20:05:36.240659+00:00",
+      "checkedAt": "2026-12-29T03:00:21.001228+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-28T20:05:38.046846+00:00",
+      "checkedAt": "2026-12-29T03:00:22.317083+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-28T20:05:39.806919+00:00",
+      "checkedAt": "2026-12-29T03:00:23.702012+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-28T20:05:43.005600+00:00",
+      "checkedAt": "2026-12-29T03:00:26.890269+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-28T20:05:43.285843+00:00",
+      "checkedAt": "2026-12-29T03:00:27.154712+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +88,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-28T20:05:43.587444+00:00",
+      "checkedAt": "2026-12-29T03:00:27.250843+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -101,13 +101,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TM183YmNqWkQxTGx3VllIZWRvN1dhaGtqTVBkakQ0ZEJxUEdIam9RWjJLd3VkTXNnVV8xY1o0X05JaTdvV0FWZmZxN1YwVHlOSXJhNjNQRXl4NzI3emNueGVWS2ZnSm5B?oc=5",
       "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
       "source": "LifeGate"
-    },
-    {
-      "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "source": "New Castle News"
     },
     {
       "topic": "clothing",
@@ -125,10 +118,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Times West Virginian",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc2NRYVVwZy1jTzNycUprVUxWbzgta0RyTWNVdHVFaFI5WXY0SGM2Skh0RFI0TjFqd0dBQl85d2RrcHBWZmdweFJNTjNwNWtyaFYxc3Z1OFdqRmZyYVBQLXFpZlJoYlp0LWkwUS1HR1JoeEpIN1RRSG15SDQtbmdCQ3ZHV2gxMGxZOGJfX3IwOUU4VGc3aDdoMVo5WU02STZXWXJiZ1BNMnJTTU0tMUcwUmhFb2c4d1FoTk1TalYtcjZpZDBJVmpKTlMwUEJqa1hUN0oxQmk5WjdmQXBSS0dpOUNycDVVWVhPT0dwZENIbEFpMVRNMURucVViNnN6eEVkaGc?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 11:00:00 GMT",
-      "source": "Times West Virginian"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - New Castle News",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2hnUTR1SkhVSmJscjh0d2dZcTM0ZHQtVVByclh4WHgwLU03WFROS0ktUGlVMnZmN0RRLXFkZmVzR3RYcGFobjhmdVJtdWNpa1ZlZG5zVVV4NzhxdzNxLVFGRE5SakVnTUhJQ0Z0czNhLWpwOWd5X3NFS2xyZE5CdlBQMElrbXZJd0xpaE01YVJfOE16VFNDOHVqSHRLS3FwSlc5NkNYWU1zLTZpRENMT05EZlBkcFNTcGtIbmRQSFlld18xMm50VGE1T1gwNXp6SXZ3Wnc5NUw3NEVtMktCak9VTFU1TkxWN0pDTTl0bFVHWFdsbW12TzdBSWdTV1dmQnZ6TkhrbUc?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "source": "New Castle News"
+    },
+    {
+      "topic": "clothing",
+      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Reuters"
     },
     {
       "topic": "games",
@@ -139,17 +139,17 @@
     },
     {
       "topic": "games",
-      "title": "The Best Retro Gaming Cyber Monday Deals [Our Favourite Picks] - Retro Dodo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ04zWlB3cWt4U0xCeWFxNEg0ZktSYWVmeXYyMHhSb1M0aXI0cTZOV2R2NENDd3JhazBkeVd5c3JNcHVhTU9XczFUNWtSZEU4ZXRkczNPeFVRY2JfV3lqNlZOc0JhWUVJejJNSHdUdERVVzdDYmdZUGYwTThIUEtTZVY0aVJTQzBWT0g4?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Retro Dodo"
-    },
-    {
-      "topic": "games",
       "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "KGUN 9"
+    },
+    {
+      "topic": "games",
+      "title": "The Best Retro Gaming Cyber Monday Deals [Our Favourite Picks] - Retro Dodo",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ04zWlB3cWt4U0xCeWFxNEg0ZktSYWVmeXYyMHhSb1M0aXI0cTZOV2R2NENDd3JhazBkeVd5c3JNcHVhTU9XczFUNWtSZEU4ZXRkczNPeFVRY2JfV3lqNlZOc0JhWUVJejJNSHdUdERVVzdDYmdZUGYwTThIUEtTZVY0aVJTQzBWT0g4?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Retro Dodo"
     },
     {
       "topic": "games",
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-28T20:05:43.921814+00:00",
+      "checkedAt": "2026-12-29T03:00:27.346830+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-28T20:05:44.475657+00:00",
+      "checkedAt": "2026-12-29T03:00:27.845995+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-28T20:05:45.146227+00:00",
+      "checkedAt": "2026-12-29T03:00:28.325839+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-28T20:05:46.242192+00:00",
+      "checkedAt": "2026-12-29T03:00:28.810143+00:00",
       "status": "ok"
     }
   ]
