@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T07:58:18.465889+00:00",
+  "checkedAt": "2026-12-30T16:12:47.082794+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-30T07:58:18.465909+00:00",
+      "checkedAt": "2026-12-30T16:12:47.082807+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-30T07:58:19.704399+00:00",
+      "checkedAt": "2026-12-30T16:12:48.358297+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-30T07:58:21.120269+00:00",
+      "checkedAt": "2026-12-30T16:12:49.606113+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-30T07:58:22.585976+00:00",
+      "checkedAt": "2026-12-30T16:12:51.283416+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-30T07:58:25.984686+00:00",
+      "checkedAt": "2026-12-30T16:12:54.657612+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-30T07:58:26.105973+00:00",
+      "checkedAt": "2026-12-30T16:12:55.081158+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +88,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-30T07:58:26.220655+00:00",
+      "checkedAt": "2026-12-30T16:12:55.540567+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -125,10 +125,10 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh garment workers return to factories as protests ease - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFoem9zMXBvemd6UTV5UVRibGYxSV9EODNNS3ROZ3NZVXRYTU9lenU2WVV4dERDZzA2NERpX3lhMldPQm1XeHUyUXNWY3NzdTBUZ2FTRTlndlQxRVpBRW9LajZhM3ZMQ3NpdnlQQlI2WHFTRHIyTFVmNDJxNnpjZlNOWnpNbXlPQ2IxV2NlUndzeVZiWnhjZVhJaTdwQWVuR0hDQzhpcWpaRk1vY0pvTUhiQ0ZqeFE?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Reuters"
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Times West Virginian",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc2NRYVVwZy1jTzNycUprVUxWbzgta0RyTWNVdHVFaFI5WXY0SGM2Skh0RFI0TjFqd0dBQl85d2RrcHBWZmdweFJNTjNwNWtyaFYxc3Z1OFdqRmZyYVBQLXFpZlJoYlp0LWkwUS1HR1JoeEpIN1RRSG15SDQtbmdCQ3ZHV2gxMGxZOGJfX3IwOUU4VGc3aDdoMVo5WU02STZXWXJiZ1BNMnJTTU0tMUcwUmhFb2c4d1FoTk1TalYtcjZpZDBJVmpKTlMwUEJqa1hUN0oxQmk5WjdmQXBSS0dpOUNycDVVWVhPT0dwZENIbEFpMVRNMURucVViNnN6eEVkaGc?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 11:00:00 GMT",
+      "source": "Times West Virginian"
     },
     {
       "topic": "games",
@@ -153,17 +153,17 @@
     },
     {
       "topic": "games",
-      "title": "The Best Retro Gaming Cyber Monday Deals [Our Favourite Picks] - Retro Dodo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ04zWlB3cWt4U0xCeWFxNEg0ZktSYWVmeXYyMHhSb1M0aXI0cTZOV2R2NENDd3JhazBkeVd5c3JNcHVhTU9XczFUNWtSZEU4ZXRkczNPeFVRY2JfV3lqNlZOc0JhWUVJejJNSHdUdERVVzdDYmdZUGYwTThIUEtTZVY0aVJTQzBWT0g4?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Retro Dodo"
-    },
-    {
-      "topic": "games",
       "title": "PlayStation Will Stick to Its Plans to Abandon Physical Games, and the Start Date for the PS5’s All-Digital Era Has Reportedly Been Set - LevelUp",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTBwM2hpVnJFUWZteEpYNnVqcGJhN3FUa0RpT2FzbkhFUG05Ul9SVERDcTVSbmJ6WUsySWtrbkl3R01iSDdsVGNRNVlrNzlZNTl1dHBtNndwTTdVRU45ZXdjaUFFekJ0cWsxWTdtNDZLYTRWaUNZT1ZfV3F6cDg2T3FWQzJZV2RxdzI1LVR0NWp0YmJZNEM0QWRoWlVIR1IwS2JWU2tiMTdVMHlWYTJvNExHcFFKNS15UVE2cU9ydVhIbkhJMG9MRVE3ZWp2c2FEclFMMkNrd0RQRUV6OTNZYU5vd05FM01MdkRsMkxTYUtTTzEyZ0hOMnVn?oc=5",
       "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
       "source": "LevelUp"
+    },
+    {
+      "topic": "games",
+      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "source": "Polygon.com"
     },
     {
       "topic": "agriculture",
@@ -171,13 +171,6 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSkd6SklSSGRlWUhwU2ozUzV3RE5FdmxjNTBzY1dRODNIRy1qTy1BMV96ZnhkRFBZNzhaMXFKLXVNYjVockhnRzNscElNVjhNazJ3bWs4clVDQktjVVRHcVg3VXNDNjlFNXE3NFFqYldiU2pDWnRiYWZ1NVdXeUM1ZS15ZHJqSmh2cTJzWFBCc3dvT25sbmEzakhhTUVOTzcyamp0U01qeVkyWG45RFBqSlBfWFp1emQxMjM3SVRuaXNGdUw5UloxSWhn0gHPAUFVX3lxTE5RYXhKeVZpakZUckc3RzBpNUM5U2VkNW9qUnR0eGJLMG9fNTlERFk2MlpKdVc1OEFMUUVPaC16UHVhcFRSMnlLXzBMX01YT3h2alB1RGl6dFJjbjc5eDRNbkRyMkJ6cTFfWmhRaUhsWmZ6ekhpQlhpYXQxeEF4aHE3ZXhJb00wSXMwZUZlYUJTR0J0VzlDSGdvTHY0T0RIU0ZWYnBiamk4OEMwLWFuWnFHTXB0VEpRN1N0Z1pqSmlhUUdNaDdpM3g0bUpjajlJcw?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "Mongabay"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Solar power can transform Bangladesh's agriculture - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdklQQjAtbGc1ZmZERlU1Q1BvLWFHWUtvbGRneFZ4Vm9QMXJZalp4SkFYa1E0MnFmMzE5WVowckducjFZX3JuRDlqSWxzRkpPc0E4WHFsNHpfd0YtSzg0Z3liNi0wNUFJQW5kU3JmQ1FxY1czdmlXUndhYWNpSTNvaTBlbFZRTlE0UGxrakxNLTdtUEFxempB?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "The Financial Express"
     },
     {
       "topic": "agriculture",
@@ -199,27 +192,34 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jWFpIZFd2Q0FjYm9ZdmZxMDloaENUdTZfNUNiMG0wdTI2eDN0VDJiU1BESVNEdHBqem5CT1pwSTVCckMtMmtXWjllRzZVSnQx?oc=5",
       "publishedAt": "Mon, 28 Dec 2026 06:40:54 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
+    },
+    {
+      "topic": "agriculture",
+      "title": "Bangladesh celebrates 50 years of Technical Cooperation Programme of FAO and launches five new initiatives to accelerate agrifood systems transformation - Food and Agriculture Organization",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeVRmQVFFTW1EWERVbDU5cEZYRURwVExDU0ZSS1ZLVmtlYkVXZ1pPU1J6RjlsSlBHdjdHcG10cW9NTEpoM1NFSGxYTTdZTmhRUGlYbnpmUjVyU1JUTW9lcW1kWlcxR0ZxMUh1Uk04STRfbXZ6a3lTRUtURi1Qckc1amh3NG9IMWZ3TlNuU0x5VHNYblVhQjJkNWd6V1dYTDA0bVF0Tm0zZ29sRVdXUEM3eUNCOFdjWDFwd2tPRWhzWFcxdVhKN1VPbGtxRjVyN0tjRTBnUHB6Rk1Hdl92UTBaLUZxZHd2Ml82cUpsZjB0WkNJS0NXMEE2YU4tX2JEMlA2WWNXMWtxUTduNEc4S0Vid0R1Q0xWNkUyNGoyanBPbVcwUEUz?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 16:34:56 GMT",
+      "source": "Food and Agriculture Organization"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-30T07:58:26.272715+00:00",
+      "checkedAt": "2026-12-30T16:12:55.699982+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-30T07:58:26.704359+00:00",
+      "checkedAt": "2026-12-30T16:12:56.146769+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-30T07:58:27.157356+00:00",
+      "checkedAt": "2026-12-30T16:12:56.606176+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-30T07:58:27.594599+00:00",
+      "checkedAt": "2026-12-30T16:12:57.053241+00:00",
       "status": "ok"
     }
   ]
