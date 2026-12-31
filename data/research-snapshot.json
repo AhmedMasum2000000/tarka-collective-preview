@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T11:06:58.701185+00:00",
+  "checkedAt": "2026-12-31T18:50:44.655790+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2026-12-31T11:06:58.701197+00:00",
+      "checkedAt": "2026-12-31T18:50:44.655807+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2026-12-31T11:06:59.858265+00:00",
+      "checkedAt": "2026-12-31T18:50:45.874260+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2026-12-31T11:07:01.197252+00:00",
+      "checkedAt": "2026-12-31T18:50:47.185030+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2026-12-31T11:07:02.723115+00:00",
+      "checkedAt": "2026-12-31T18:50:48.505375+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2026-12-31T11:07:05.697252+00:00",
+      "checkedAt": "2026-12-31T18:50:51.398842+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2026-12-31T11:07:21.949579+00:00",
+      "checkedAt": "2026-12-31T18:50:51.465883+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +88,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2026-12-31T11:07:22.059618+00:00",
+      "checkedAt": "2026-12-31T18:50:51.516992+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -127,7 +127,7 @@
       "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Times West Virginian",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc2NRYVVwZy1jTzNycUprVUxWbzgta0RyTWNVdHVFaFI5WXY0SGM2Skh0RFI0TjFqd0dBQl85d2RrcHBWZmdweFJNTjNwNWtyaFYxc3Z1OFdqRmZyYVBQLXFpZlJoYlp0LWkwUS1HR1JoeEpIN1RRSG15SDQtbmdCQ3ZHV2gxMGxZOGJfX3IwOUU4VGc3aDdoMVo5WU02STZXWXJiZ1BNMnJTTU0tMUcwUmhFb2c4d1FoTk1TalYtcjZpZDBJVmpKTlMwUEJqa1hUN0oxQmk5WjdmQXBSS0dpOUNycDVVWVhPT0dwZENIbEFpMVRNMURucVViNnN6eEVkaGc?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 11:00:00 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "Times West Virginian"
     },
     {
@@ -204,22 +204,22 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2026-12-31T11:07:28.770572+00:00",
+      "checkedAt": "2026-12-31T18:50:51.564292+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2026-12-31T11:07:29.249589+00:00",
+      "checkedAt": "2026-12-31T18:50:52.020260+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2026-12-31T11:07:29.684065+00:00",
+      "checkedAt": "2026-12-31T18:50:52.477755+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2026-12-31T11:07:30.102582+00:00",
+      "checkedAt": "2026-12-31T18:50:52.997176+00:00",
       "status": "ok"
     }
   ]
