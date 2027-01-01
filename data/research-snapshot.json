@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T08:27:51.933169+00:00",
+  "checkedAt": "2027-01-01T17:30:18.602284+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2027-01-01T08:27:51.933185+00:00",
+      "checkedAt": "2027-01-01T17:30:18.602298+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2027-01-01T08:27:53.154145+00:00",
+      "checkedAt": "2027-01-01T17:30:19.855857+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2027-01-01T08:27:54.500165+00:00",
+      "checkedAt": "2027-01-01T17:30:21.411307+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2027-01-01T08:27:56.080439+00:00",
+      "checkedAt": "2027-01-01T17:30:22.947284+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,30 +68,27 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2027-01-01T08:27:59.412191+00:00",
-      "status": "ok",
-      "value": 53.42171316,
-      "year": "2024"
+      "checkedAt": "2027-01-01T17:30:26.128857+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "SP.POP.TOTL",
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2027-01-01T08:27:59.558301+00:00",
-      "status": "ok",
-      "value": 175686899,
-      "year": "2025"
+      "checkedAt": "2027-01-01T17:30:44.256989+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     },
     {
       "code": "FP.CPI.TOTL.ZG",
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2027-01-01T08:27:59.681260+00:00",
-      "status": "ok",
-      "value": 8.7687628116114,
-      "year": "2025"
+      "checkedAt": "2027-01-01T17:31:02.297144+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
     }
   ],
   "headlines": [
@@ -129,41 +126,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc2NRYVVwZy1jTzNycUprVUxWbzgta0RyTWNVdHVFaFI5WXY0SGM2Skh0RFI0TjFqd0dBQl85d2RrcHBWZmdweFJNTjNwNWtyaFYxc3Z1OFdqRmZyYVBQLXFpZlJoYlp0LWkwUS1HR1JoeEpIN1RRSG15SDQtbmdCQ3ZHV2gxMGxZOGJfX3IwOUU4VGc3aDdoMVo5WU02STZXWXJiZ1BNMnJTTU0tMUcwUmhFb2c4d1FoTk1TalYtcjZpZDBJVmpKTlMwUEJqa1hUN0oxQmk5WjdmQXBSS0dpOUNycDVVWVhPT0dwZENIbEFpMVRNMURucVViNnN6eEVkaGc?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "Times West Virginian"
-    },
-    {
-      "topic": "games",
-      "title": "Retro Gaming Consoles: Last-Minute Gifts for Nostalgic Gamers (Who Are Already Sick of GTA VI) - VICE",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wMDBaYXhpMl82a25lNXdFcjN2b055aFNEOHBWbFpyblc0TFNTNF9uclZrWF80azhpN0xNcnlyRVlwTVFkTHh2WWN0d293dVlKWjdsdDdQYzB5VDR4V3NWUnNPZ05uZ1FDc3pDbTVnQk16WDc3NGNr?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "source": "VICE"
-    },
-    {
-      "topic": "games",
-      "title": "A Linux distro based on Arch Linux for retro gaming - Adafruit",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBqaGxwRW9CYVBWaEJzQ1R3X1hXWkxLTmdfRHpianBVNmdIdDFYWlZ6dFpzVXV4cW1abEhPQzcycU1JZ21seE82Wko0NXY5cFB5TEdKWE1ubzdjVUxqNXhnWndmdzVJNzJKbUNpa0EwNlAySW9YVXdFZ3VpTTY0dlhmN09YRDFqZzk0T2YwVnJYbkE?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 14:42:03 GMT",
-      "source": "Adafruit"
-    },
-    {
-      "topic": "games",
-      "title": "Tucson retro game store owner on the future of physical video games - KGUN 9",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmVlQ3VCZVJwRXJ2d0J6U0xFV21sclo0cW0ybHFXcFQ1ZUNSV3ozWW5UN3ZEc3F4SVFMYk9aZEJhTVNZQkFJd0FkazdVTUJGdVlmN0JBX3UtWjdtalBWWnpYaXliODN5M0EyOUFtQndTNTJHcXF6dDBxWkVLVzFkdkVBX1hvcWFiN2tTaFJMalNHOGxKb3B4NGZqVWt0WGpSc1o4bUVkaTBVX1N4V3A3dzN0dTZfc21yU1AxRksyckRTamI2OEJNMjRQdDQ1MFdvZ1BadQ?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "source": "KGUN 9"
-    },
-    {
-      "topic": "games",
-      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs - Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLV2xIbjRmMFNVQjVZQXkxZ2ZpTzRUdFNsNnFaMUd4aEl4UGs2YVF3VHRRUnV0Ty02djlYOUF3NUg2ZGtPUThabWRNczJ6YkFCdU1GNUtTdGpULUJBai1wdFE4UE5VRGRvRGdRQk1DVUJVQQ?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "Polygon.com"
-    },
-    {
-      "topic": "games",
-      "title": "PlayStation Will Stick to Its Plans to Abandon Physical Games, and the Start Date for the PS5’s All-Digital Era Has Reportedly Been Set - LevelUp",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTBwM2hpVnJFUWZteEpYNnVqcGJhN3FUa0RpT2FzbkhFUG05Ul9SVERDcTVSbmJ6WUsySWtrbkl3R01iSDdsVGNRNVlrNzlZNTl1dHBtNndwTTdVRU45ZXdjaUFFekJ0cWsxWTdtNDZLYTRWaUNZT1ZfV3F6cDg2T3FWQzJZV2RxdzI1LVR0NWp0YmJZNEM0QWRoWlVIR1IwS2JWU2tiMTdVMHlWYTJvNExHcFFKNS15UVE2cU9ydVhIbkhJMG9MRVE3ZWp2c2FEclFMMkNrd0RQRUV6OTNZYU5vd05FM01MdkRsMkxTYUtTTzEyZ0hOMnVn?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "source": "LevelUp"
     },
     {
       "topic": "agriculture",
@@ -204,22 +166,24 @@
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2027-01-01T08:27:59.746870+00:00",
-      "status": "ok"
+      "checkedAt": "2027-01-01T17:31:20.339680+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2027-01-01T08:28:00.290508+00:00",
+      "checkedAt": "2027-01-01T17:31:20.876778+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2027-01-01T08:28:00.890656+00:00",
-      "status": "ok"
+      "checkedAt": "2027-01-01T17:31:21.453752+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2027-01-01T08:28:01.451072+00:00",
+      "checkedAt": "2027-01-01T17:31:21.917015+00:00",
       "status": "ok"
     }
   ]
