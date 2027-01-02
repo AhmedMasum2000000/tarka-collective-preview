@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T23:46:05.194912+00:00",
+  "checkedAt": "2027-01-02T06:33:12.103164+00:00",
   "competitors": [
     {
       "name": "Social Square",
       "url": "https://socialsquare.co/",
-      "checkedAt": "2027-01-01T23:46:05.194936+00:00",
+      "checkedAt": "2027-01-02T06:33:12.103180+00:00",
       "title": "Social Square | UGC Marketplace for Creators",
       "description": "Get paid to create content for brands with Social Square. Discover UGC campaigns, collaborate with companies, publish",
       "mentions": [
@@ -19,7 +19,7 @@
     {
       "name": "Bengal Reach",
       "url": "https://www.bengalreach.com/",
-      "checkedAt": "2027-01-01T23:46:06.426945+00:00",
+      "checkedAt": "2027-01-02T06:33:13.284759+00:00",
       "title": "bengalReach - Connect Influencers with Brands in Bangladesh",
       "description": "Leading influencer marketing platform in Bangladesh. Connect local influencers with brands for authentic social media campaigns across",
       "mentions": [
@@ -33,7 +33,7 @@
     {
       "name": "Maroon Ltd.",
       "url": "https://www.maroonltd.com/",
-      "checkedAt": "2027-01-01T23:46:07.696508+00:00",
+      "checkedAt": "2027-01-02T06:33:14.559172+00:00",
       "title": "Maroon Limited",
       "description": "A PR and Digital Communication Agency in Dhaka, Bangladesh.",
       "mentions": [
@@ -48,7 +48,7 @@
     {
       "name": "Ngital",
       "url": "https://ngital.com/",
-      "checkedAt": "2027-01-01T23:46:08.908929+00:00",
+      "checkedAt": "2027-01-02T06:33:15.881062+00:00",
       "title": "Ngital – Digital Marketing Agency in Dhaka, Bangladesh",
       "description": "Digital Marketing Agency in Dhaka, Bangladesh",
       "mentions": [
@@ -68,7 +68,7 @@
       "name": "Internet use",
       "unit": "% of population",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BD",
-      "checkedAt": "2027-01-01T23:46:11.816222+00:00",
+      "checkedAt": "2027-01-02T06:33:19.093127+00:00",
       "status": "ok",
       "value": 53.42171316,
       "year": "2024"
@@ -78,7 +78,7 @@
       "name": "Population",
       "unit": "people",
       "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BD",
-      "checkedAt": "2027-01-01T23:46:11.900367+00:00",
+      "checkedAt": "2027-01-02T06:33:19.175827+00:00",
       "status": "ok",
       "value": 175686899,
       "year": "2025"
@@ -88,7 +88,7 @@
       "name": "Inflation",
       "unit": "% annual",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BD",
-      "checkedAt": "2027-01-01T23:46:11.975067+00:00",
+      "checkedAt": "2027-01-02T06:33:19.219218+00:00",
       "status": "ok",
       "value": 8.7687628116114,
       "year": "2025"
@@ -118,17 +118,17 @@
     },
     {
       "topic": "clothing",
-      "title": "Bangladesh Garment Workers Fired or Suspended After Wage Protests - The Business of Fashion",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZEMTdwQTJ5X0ppRkNSRXdCZE84NUcwS1I0ekhvWWluQnpsbC05d0VjQnRSaWxRMEI5YmpCS2tkVU1teGt1c0FldG9TUFV6LTEzUUZhSld0OUZhYlg4WGV1TW5kMnJNeWo5Mk5jYmZRcDV4ZmNzMF9BdmdUUlFYQlk1MTR2Y0hpNkRmMmswQllYd2tKSnM0eTNlS0tWRmpVWE1seU5XTHJIbjRMdW03LVNIb01EeGp0ZlFjVA?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "The Business of Fashion"
-    },
-    {
-      "topic": "clothing",
       "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - Times West Virginian",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQc2NRYVVwZy1jTzNycUprVUxWbzgta0RyTWNVdHVFaFI5WXY0SGM2Skh0RFI0TjFqd0dBQl85d2RrcHBWZmdweFJNTjNwNWtyaFYxc3Z1OFdqRmZyYVBQLXFpZlJoYlp0LWkwUS1HR1JoeEpIN1RRSG15SDQtbmdCQ3ZHV2gxMGxZOGJfX3IwOUU4VGc3aDdoMVo5WU02STZXWXJiZ1BNMnJTTU0tMUcwUmhFb2c4d1FoTk1TalYtcjZpZDBJVmpKTlMwUEJqa1hUN0oxQmk5WjdmQXBSS0dpOUNycDVVWVhPT0dwZENIbEFpMVRNMURucVViNnN6eEVkaGc?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "Times West Virginian"
+    },
+    {
+      "topic": "clothing",
+      "title": "Hurt by the Iran war, Bangladesh’s colossal clothing industry pushes for solar energy - News4JAX",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2EyOE90MEtrX0llOGJ2SmRyZ0RtV1kwMXJKUURrWlNzS3R0ai04d1J4WjMyZWVuN0tSaEpmb0hmN2ZmbTZMS2p6VkVneU1BNDQ4UlUwaENyVnpLVW5rTlJkX25uQUJxWnZaQ0tBNXRYSWtjNF8wWm1OODRCMEp4ejBIQnBYNXFWdjNGOFdNVXVPM1owb0NJRVNkSTNPOTAyOVVqZnhFVWExX2JhS2YzaU1hUF85cEZzMTM4MkFYRVUwVHhvNEUtTk91ekR0dw?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "source": "News4JAX"
     },
     {
       "topic": "games",
@@ -181,6 +181,13 @@
     },
     {
       "topic": "agriculture",
+      "title": "Bangladesh joins 4th International Food and Agriculture Exhibition in Karachi - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOY3QzcFRkd1VVeVhUMG1JcGF5MW53SmtzRzRJeHd5SHF1eEp3WTBWVnpXaTE3UjNwS2RsbXVoeWo2LUNNQzZpcHMwV0JPUlAtNnZxbVhRcmpRWnI2cjlYUzBKRUw3UDBEcC1peVBzYUZEV2g4S2ZTeA?oc=5",
+      "publishedAt": "Sat, 26 Dec 2026 17:34:35 GMT",
+      "source": "New Age BD"
+    },
+    {
+      "topic": "agriculture",
       "title": "Department of Fisheries holds workshop to prepare Bangladesh for BBNJ Agreement - The Business Standard",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWV6NGZVT3htR0JvaENpVHdNT3U4VnhNT2dHQTlTNGc2OGN3U0cxZmk5c3hFY2FiSDBEYmR0eFhkakVVSVhiWkxCaTNwYkV2QU1vY2FXd1FIanZrN05FcWhndGNMSkVwSHhzQ2E4VjBoRVA2bWY2cTZaMGVsQjRTRll0OHhvQTJONFM0a2xIWVhLWkFkU2hOTTdSTlpISXQtXzczZENuRVpJdUJsTTR1LUpad1c4ZGhWVVNBbw?oc=5",
       "publishedAt": "Tue, 22 Dec 2026 05:50:51 GMT",
@@ -192,34 +199,27 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jWFpIZFd2Q0FjYm9ZdmZxMDloaENUdTZfNUNiMG0wdTI2eDN0VDJiU1BESVNEdHBqem5CT1pwSTVCckMtMmtXWjllRzZVSnQx?oc=5",
       "publishedAt": "Mon, 28 Dec 2026 06:40:54 GMT",
       "source": "Bangladesh Sangbad Sangstha (BSS)"
-    },
-    {
-      "topic": "agriculture",
-      "title": "Bangladesh celebrates 50 years of Technical Cooperation Programme of FAO and launches five new initiatives to accelerate agrifood systems transformation - Food and Agriculture Organization",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeVRmQVFFTW1EWERVbDU5cEZYRURwVExDU0ZSS1ZLVmtlYkVXZ1pPU1J6RjlsSlBHdjdHcG10cW9NTEpoM1NFSGxYTTdZTmhRUGlYbnpmUjVyU1JUTW9lcW1kWlcxR0ZxMUh1Uk04STRfbXZ6a3lTRUtURi1Qckc1amh3NG9IMWZ3TlNuU0x5VHNYblVhQjJkNWd6V1dYTDA0bVF0Tm0zZ29sRVdXUEM3eUNCOFdjWDFwd2tPRWhzWFcxdVhKN1VPbGtxRjVyN0tjRTBnUHB6Rk1Hdl92UTBaLUZxZHd2Ml82cUpsZjB0WkNJS0NXMEE2YU4tX2JEMlA2WWNXMWtxUTduNEc4S0Vid0R1Q0xWNkUyNGoyanBPbVcwUEUz?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "Food and Agriculture Organization"
     }
   ],
   "feedStatus": [
     {
       "topic": "creator",
-      "checkedAt": "2027-01-01T23:46:12.049249+00:00",
+      "checkedAt": "2027-01-02T06:33:19.262796+00:00",
       "status": "ok"
     },
     {
       "topic": "clothing",
-      "checkedAt": "2027-01-01T23:46:12.471961+00:00",
+      "checkedAt": "2027-01-02T06:33:19.718607+00:00",
       "status": "ok"
     },
     {
       "topic": "games",
-      "checkedAt": "2027-01-01T23:46:12.897813+00:00",
+      "checkedAt": "2027-01-02T06:33:20.205711+00:00",
       "status": "ok"
     },
     {
       "topic": "agriculture",
-      "checkedAt": "2027-01-01T23:46:15.473650+00:00",
+      "checkedAt": "2027-01-02T06:33:20.726133+00:00",
       "status": "ok"
     }
   ]
